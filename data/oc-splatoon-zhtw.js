@@ -894,7 +894,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         title: "練魚公司",
         subtitle: "Kamabo Co.",
         type: "Organization",
-        summary: []
+        summary: [""]
     },
     "Squid Sisters": {
         title: "潮色姊妹",
@@ -931,7 +931,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Inkadia",
         type: "Location",
         summary : [
-            "跟蠻殼地區和鹽辛地區比起來相對比較現代化的地區。高領市以外，軟體山和章魚軍團管轄的山谷都在高領地區的範疇以內，在水下也有深海村鎮。"
+            "跟蠻殼地區和鹽辛地區比起來相對比較現代化的地區。高領市以外，軟體山和章魚軍團管轄的山谷也都在高領地區的範疇以內，在水下也存在著深海村鎮。"
         ]
     },
     "Inkopolis Plaza" : {
@@ -947,7 +947,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Inkopolis Square",
         type: "Location",
         summary: [
-            "高領市的一處街區。原先這裡是治安有些問題的區域，但在高領市政府在實施改建計畫、並在ME2017年完成十代塔的翻修、以其作為第二個辦理漆彈賽的地方以後，變成了另一個年輕魷魚聚集的場所。"
+            "高領市的一處街區。原先這裡是治安有些問題的區域，但在高領市政府在實施改建計畫、並在ME2017年完成十足塔的翻修、以其作為第二個辦理漆彈賽的地方以後，變成了另一個年輕魷魚聚集的場所。"
         ]
     },
     "Inkopolis Tower": {
@@ -955,8 +955,9 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Inkopolis Tower",
         type: "Location",
         summary: [
-            "位於高領市中心的專門用來主辦漆彈賽的高塔。塔內社置了專用地下交通水管線，讓魷魚可以輕易的從魷空塔到移動到各式場景打漆彈。（待補）"
-//            ,"在ME2000年初，高領政府看上了水母社會的財力潛能和喜歡觀賞比賽的天性，開始了一系列將漆彈作為商業企劃主題的專案，，設置了專用地下交通水管線到這些場地讓魷魚可以輕易的從魷空塔到移動到各式場景打漆彈。"
+            "專門用來主辦漆彈賽的高塔，位於高領市中心，於ME2015年開張。",
+            "在ME2000年初，高領政府看上了水母社會的財力潛能和喜歡觀賞比賽的天性，開始了一系列將漆彈作為商業企劃主題的專案，魷空塔做為漆彈比賽選手的集散地，可以說是該專案的中心。",
+            "塔內設備基本上是為了比賽的魷魚而設計，有簡單的餐廳、大型遊戲機台區讓等候的選手可以打發時間、暖身用靶場、也可以預約會議室開作戰會議。塔內設置了專用地下交通水管線，以各式商家合作徵選場地該管線會，讓魷魚可以輕易的從魷空塔到移動到各式場景打漆彈。"
         ]
     },
     "Bar‘N’Arcades": {
@@ -969,13 +970,13 @@ const SPLAT_LORE_DATA_ZHTW = {
         title: "蠻殼鎮",
         subtitle: "Splatsville",
         type: "Location",
-        summary: []
+        summary: [""]
     },
     "Octo Valley": {
         title: "蛸壺山谷",
         subtitle: "Octo Valley",
         type: "Location",
-        summary: ["章魚軍團的大本營，章魚兵學院和軍團政府都在這邊活動。（待補）"]
+        summary: ["章魚軍團的大本營，章魚兵學院和軍團政府都在這邊活動。在３號的影響下一度變得非常混亂。"]
     },
     "Octo Canyon": {
         title: "蛸壺峽谷",
@@ -987,7 +988,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         title: "軟體山",
         subtitle: "Mount Nantai",
         type: "Location",
-        summary: []
+        summary: ["位於蛸壺山谷和高領市之間的一座山，是脫離軍團章魚們的必經之路，也是OCTA大本營的所在地。"]
     },
     "Deepsea Metro" : { //dont apply this into bio yet because we may want one for th event in octo expansion??
         title: "深海地鐵",
@@ -1009,7 +1010,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Humanoid Cephalopod",
         type: "Notes",
         summary: [
-            "魷魚和章魚的通稱。這兩個種族在演化出了獨特的身體構造－他們的身體構造大部分是以墨水組成。他們的身體在沾上太多不同顏色的墨水或是過量的水時，就會因為身體無法保持形狀而溶解身亡。（待補）"
+            "魷魚和章魚的通稱。這兩個種族在演化出了獨特的身體構造－他們的身體構造大部分是以墨水組成。他們的身體在沾上太多不同顏色的墨水或是過量的水時，就會因為身體無法保持形狀而溶解身亡。在軟體世紀史前的年代，互相噴墨的爭鬥是這兩個種族賭上性命的最後手段，但重生裝置的出現讓。"
         ]
     },
     "Octarians" : {
