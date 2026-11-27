@@ -444,27 +444,26 @@ const SPLAT_CHARA_DATA_EN = {
         "Angelica" : { 
             name: "Angelica",
             summary: [
-                "教父先生的親信手下之一，在高領地區活動。出生於深海地區某宗教族群中，在鎮內發生一場慘劇後被教父先生撿走並提拔與訓練多年。認為自己的命運有幸被改寫所以很重視新的生活跟職責。後來她終於被教父先生任命為隊長，領著其他幾個手下幫他控管他在高領地區的勢力。",
-                "經常使用的武器從針筒、復古針筒、手術刀、飛刀到鋼絲都有，也曾經用過古代刑具。擅長化學與調製藥劑，組織裡的製毒擔當，擅長用毒液體、毒墨水跟溶劑進行任務。",
-                "是個看起來有點陰鬱的少女，除了皺眉以外沒有太多其他的表情。舉止俐落有氣質，心思精明，有著過人的機智。她的計畫力跟領導力也很出眾，還非常注重效率。上面不管派什麼任務都難不倒她，可以看出她對自己的工作技能有十足的自信。",
-                "有很多個身分，這些身分的背景跟衣裝都是她自己一手設計的。"
+                "One of the Godfather's Acolytes and his most trusted subordinates. She was born into a religious community in the deep sea district, and after a horrific incident in her town, the Godfather took her in, raised her and trained her for years. Feeling that her fate had been rewritten for the better, she takes her new life and duties very seriously. The Godfather eventually appointed her as a leader, and she now leads a small team that oversees his operations in [[Inkadia]].",
+                "Her signature weapon is an antique syringe, but she also uses needles, blades and even ancient torture devices. Her knowledge of chemistry makes her the organization's poison specialist, and she often carries out missions with poisoned ink and solvents.",
+                "She comes across as a gloomy and mysterious lady. She rarely shows any expression other than a frown, but she always carries herself with elegance and good manners. She is very intelligent and quick to read a situation, which makes her a reliable leader for her subordinates. She plans every mission carefully and takes great pride in her work. Going undercover is one of her specialties. She has created several identities along with their backstories and outfits."
             ],
             notes: [
-                "她代表的按鈕是音量-鍵，將名字的A顛倒可拆成V（對應volume）跟-",
-                "她的完整名字翻成中文是安潔莉卡，安潔則是小名（英文寫作Angel）",
-                "她跟蘭斯同齡"
+                "She represents the volume down button. The A in her name can be flipped upside down to become a V (for volume) and a '-'.",
+                "Her nickname is Angel.",
+                "She's the same age as Lance."
             ],
             relationships: [
-                {"Father Chelon": "讓自己能獲得人生的人物，發誓永遠效忠對方，對他很欣賞也很尊敬，想要獲得他的認可。有時會對他露出撒嬌的一面。稱呼他為「父親大人」或「爸爸」"},
-                {Lucian: "在一起任務衝突中相遇，差點互相置對方於死地。最後被安排到同隊，是手下也是伙伴。經常被對方用言語戲弄，會罕見的被他挑起一點情緒。"},                
-                {RJ: "從小就跟對方一起在教父先生的提拔下長大，對他的所有事情瞭若指掌，是手下是伙伴也是某種程度上的家人。"},
-                {Lance: "一直猜測對方是否知曉自己身分，也知道他會成為自己的敵人而一直對他很警戒，也因為臥底時的相處對他產生了會心軟的情愫而感到很困擾。"},
-                {Damian: "教父先生安排給自己的新人，一直盡力指導他，確保他不會搞砸。是手下也是伙伴，有時還是不由自主地替他操心。"},
-                {Leon: "因工作需要，偶爾得在賭場與他會面。起初覺得這個人很討厭，相處久了發現對方是少數能談心的對象，有時會對他露出自己比較脆弱的一面。兩人之間總是話中有話。"},
+                { "Father Chelon": "The man who gave her a new life. She has sworn eternal loyalty to him. She admires and respects him deeply. Sometimes she shows a sweeter side when she is with him. She calls him \"Father\" or \"Papa\"."},
+                { Lucian: "They met during a clash on a mission and nearly killed each other. They were later put on the same team, where he is both her subordinate and her partner. He's always teasing her, and he's one of the rare people who can get a reaction out of her." },
+                { RJ: "They grew up together under the Godfather's care, and she knows everything about him. He is her subordinate, her partner and somewhat of a family." },
+                { Lance: "She is always wondering whether he has seen through her disguises or not. She knows very well that he will one day become her enemy, yet during her time undercover, she has grown a soft spot for him. This man seems to stir up feelings she'd rather not have."},
+                { Damian: "A newcomer the Godfather assigned to her. She does her best to guide him and make sure he doesn't mess up. He's her subordinate and partner, and sometimes she can't help worrying about him." },
+                // { Leon: "Her work sometimes requires her to meet him at the casino. At first she found him annoying, but over time she realized he's one of the few people she can open up to, and she sometimes lets him see her more vulnerable side. There's always more to their conversations than what's said out loud." }
             ],
-            variant:[
-                {work: "常駐工作裝"}
-            ]            
+            variant: [
+                { work: "Work" }
+            ]
         },
         "Lucian" : { 
             name: "Lucian",
