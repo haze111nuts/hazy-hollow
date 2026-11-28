@@ -624,18 +624,16 @@ const SPLAT_CHARA_DATA_EN = {
         "Leon" : { 
             name: "Leon",
             summary: [
-                "某家賭場的人員，精通多種賭桌遊戲還很會應付客人所以是個萬用員工，除了擔任荷官以外有時在賭場的休閒酒吧兼職。非常喜歡打撞球，可以經常看到他在酒吧附設的撞球台一邊聊天一邊陪客人打。",
-                "個性輕浮，總是一副無憂無慮﹑老神在在的樣子。很會和人攀談、搭訕跟拍馬屁，總是可以很輕易的把客人的情報問到手。因為個性很有魅力，是賭場裡的萬人迷。",
-                "有吸煙的習慣，似乎一直改不掉。"
+                "An all-round employee at the Brine Springs Hotel & Casino. He mainly works as a dealer, but since he knows his way around most table games and is great with guests, he also covers shifts at the casino's lounge bar now and then. He's a big fan of pool, and he's often seen at the bar's pool table, playing a few rounds with guests while chatting them up.",
+                "He's laid-back and always looks like he doesn't have a care in the world. He's a smooth talker who likes to flirt his way through a conversation, and he always manages to get guests to tell him what he wants to know. His charm has made him the casino's heartthrob.",
+                "He has a smoking habit and has a hard time quitting."
             ],
             notes: [
-                "設定上有加入英國人的概念，而且有蘇格蘭口音，但不確定要怎麼合理解釋所以先當作隱藏設定"
+                "Conceptually, he is British, with a Scottish accent.",
             ],
             relationships: [
-                {Paul: "去當鋪當東西的時候認識，不知道是不是因為都很愛錢所以兩人熟的很快，每次對話都在瘋狂挖苦對方互相嘴炮。"},
-                // {Angelica: "因工作需要，偶爾得在賭場與她會面。可以看穿她的心思，一直在想辦法讓她放鬆或讓她開心點。對待她特別用心，會稱呼她為「大小姐」「我的小姐」或「我的女神」"},
-                // {Dorothy: "在[[章魚軍團]]學院時期被對方照料過，一次偶然被對方認出來，後來一直保持聯絡，兩人似乎很和的來。某種程度上是啟發自己的人。"}
-            ],            
+                { Paul: "They met when Leon went to Paul's shop to pawn something, and the two hit it off right away. They seem to be roasting each other constantly." },
+            ],
         },        
         "Alan" : { 
             name: "Alan",
