@@ -701,15 +701,15 @@ const SPLAT_CHARA_DATA_EN = {
         "Noir" : { 
             name: "Noir",
             summary: [
-                "出生於地下章魚社會，被迫替那裡的幫派工作，在一次衝突中逃出後碰巧遇見了在幫忙處理章魚事務的小布，在對方的幫助之下第一次離開地下，得到了在陸上世界生活的機會。沒地方去的他住進小布的家，一邊探索一邊適應新的社會。",
-                "是個性格單純、毫無心機的少年，總是憑直覺或本能行動，也因為這樣在戰鬥與運動反應力上有強烈的天賦，在戰場上可以毫不猶豫的做出判斷，是個極為優秀的前鋒戰力。因為成長環境的緣故，他的行為舉止有點像野生動物，還特別喜歡用章魚的姿態行動。社會化程度有些不足，不太理解社會慣常的人際互動模式，陸上語也有點差強人意所以經常出現溝通困難的狀況，但是他的感情很豐沛，對陸上的世界充滿了好奇心。"
+                "An Octarian boy who was forced to work for a gang. After getting away, he ran into Blade, who was helping [[Octarians]] escape from underground at the time, and with his help, he made it to the surface for the first time. With nowhere else to go, he moved in with Blade, and he's still learning how life on the surface works.",
+                "He's a simple, honest boy with no hidden agenda, and he tends to act on instinct. That gives him amazing reflexes in battle and sports, and he never hesitates on the battlefield, which makes him an excellent frontline player. Because of how he grew up, he behaves a lot like a stray cat, and he especially likes moving around in his octopus form. He isn't used to how people normally interact, and he can't speak the Inkling language very well yet, so he often has trouble getting his point across.Still, he's very open with his feelings and curious about everything on the surface."
             ],
             notes: [
                 "This is a collab OC belongs @PAI.",
             ],
             relationships: [
-                {Blade: "朋友"}
-            ]   
+                { Blade: "His friend and roommate." },
+            ],
         },        
         "Moyer" : { 
             name: "Moyer",
