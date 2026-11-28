@@ -608,17 +608,18 @@ const SPLAT_CHARA_DATA_EN = {
         "Paul" : { 
             name: "Paul",
             summary: [
-                "在一代主線時間點登場。是高領市一家當鋪的老闆。一次負責給電動遊樂場提供獎品，結果獎品出現問題而向小布尋求幫助。在事情解決後為了感謝對方而經常邀請對方來店裡，特地在當鋪中整理出一個角落給BBB開聚會或作戰會議。",
-                "是個友善又風趣的商人大叔，喜歡分享知識、偶爾還會出一些謎題跟知識小問題給店裡的年輕人猜，還是那種經常講老爸笑話的人，偶爾會遭附近的年輕人批評說「很尬」，即使如此還是一直努力在學習年輕人之間流行的事物。很支持大家多玩射擊運動（這樣他的二手武器才有賣頭！）。算是個豪邁的人，但他有時也會露出小氣鬼的一面。"
+                "First appeared in the main story of Splatoon 1. He owns a pawnshop in [[Inkopolis|Inkopolis City]]. He once supplied the prizes for an event at [[Bar‘N’Arcades]], and when something went wrong in the event, he turned to Blade for help. After everything was sorted out, he set aside a corner of the shop as a hangout and meeting spot for [[BBB]] as a thanks.",
+                "He is a friendly, funny businessman who loves sharing what he knows, and he loves throwing riddles and trivia questions at the kids around the shop. He's also a big fan of dad jokes, which the local kids find cringe, but he still tries hard to keep up with what's popular among them. He's all for people playing more splat battles (after all, that's how his used weapons sell!). He's loud and easygoing, but every now and then, his stingy side slips out.",
             ],
             notes: [
-                "他代表的按鈕是電源鍵，名字來自Power（電源）"
+                "He represents the power button, and his name is derived from \"Power\".",
             ],
             relationships: [
-                {Yoni: "在電子遊樂場事件相識。可能因為都是見錢眼開的類型而很合得來，每次對方來店裡時都會拿出一堆當鋪裡的寶物向他炫耀。"},
-                {Roy: "當鋪的打工少年，對他很是照顧，看他很喜歡古董武器所以經常傳授他一些古董機械知識跟鑑定技巧。"},
-                {Leon: "對方來店裡當東西的時候認識，不知道是不是因為都很勢力眼所以兩人熟的很快，每次對話都在瘋狂挖苦對方互相打嘴炮。"}
-            ]                         
+                { Yoni: "They met during the incident at [[Bar‘N’Arcades]]. They seem to get along great because they're both money-hungry. Paul shows him a pile of the shop's treasures every time he stops by." },
+                { Roy: "The part-timer at his shop. Paul looks out for him a lot, and since Roy loves antique weapons, Paul often teaches him about antique mechanics and how to appraise them." },
+                { Blade: "Blade helped him out at [[Bar‘N’Arcades]], and Paul now treats him as one of his favorite regulars." },                
+                { Leon: "They met when Leon came to the shop to pawn something and the two hit it off right away. They seem to be roasting each other constantly." },
+            ],                     
         },
         "Leon" : { 
             name: "Leon",
@@ -631,9 +632,9 @@ const SPLAT_CHARA_DATA_EN = {
                 "設定上有加入英國人的概念，而且有蘇格蘭口音，但不確定要怎麼合理解釋所以先當作隱藏設定"
             ],
             relationships: [
-                {Paul: "去當鋪當東西的時候認識，不知道是不是因為都很愛錢所以兩人熟的很快，每次對話都在瘋狂挖苦對方互相打嘴炮。"},
-                {Angelica: "因工作需要，偶爾得在賭場與她會面。可以看穿她的心思，一直在想辦法讓她放鬆或讓她開心點。對待她特別用心，會稱呼她為「大小姐」「我的小姐」或「我的女神」"},
-                {Dorothy: "在[[章魚軍團]]學院時期被對方照料過，一次偶然被對方認出來，後來一直保持聯絡，兩人似乎很和的來。某種程度上是啟發自己的人。"}
+                {Paul: "去當鋪當東西的時候認識，不知道是不是因為都很愛錢所以兩人熟的很快，每次對話都在瘋狂挖苦對方互相嘴炮。"},
+                // {Angelica: "因工作需要，偶爾得在賭場與她會面。可以看穿她的心思，一直在想辦法讓她放鬆或讓她開心點。對待她特別用心，會稱呼她為「大小姐」「我的小姐」或「我的女神」"},
+                // {Dorothy: "在[[章魚軍團]]學院時期被對方照料過，一次偶然被對方認出來，後來一直保持聯絡，兩人似乎很和的來。某種程度上是啟發自己的人。"}
             ],            
         },        
         "Alan" : { 
