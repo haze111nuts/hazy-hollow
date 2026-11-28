@@ -608,16 +608,16 @@ const SPLAT_CHARA_DATA_EN = {
         "Paul" : { 
             name: "Paul",
             summary: [
-                "First appeared in the main story of Splatoon 1. He owns a pawnshop in [[Inkopolis|Inkopolis City]]. He once supplied the prizes for an event at [[Bar‘N’Arcades]], and when something went wrong in the event, he turned to Blade for help. After everything was sorted out, Paul took a liking to Blade and let him hang out at the shop whenever he wanted. Later, he also let [[BBB]] use a corner of the shop for their meetings.",
+                "First appeared in the main story of Splatoon 1. He owns a pawnshop in [[Inkopolis|Inkopolis City]]. He supplied some of the prizes for an event at [[Bar‘N’Arcades]], It was Blade who helped him when the event went wrong. After everything was sorted out, Paul took a liking to Yoni and Blade and he let them hang out at the shop whenever they wanted. Later, he also let [[BBB]] use a corner of the shop for their meetings.",
                 "He is a friendly, funny businessman who loves sharing what he knows, and he loves throwing riddles and trivia questions at the kids around the shop. He's also a big fan of dad jokes, which the local kids find cringe, but he still tries hard to keep up with what's popular among them. He's all for people playing more splat battles (after all, that's how his used weapons sell!). He's loud and easygoing, but every now and then, his stingy side slips out.",
             ],
-            notes: [
-                "He represents the power button, and his name is derived from \"Power\".",
-            ],
+            // notes: [
+            //     "He represents the power button, and his name is derived from \"Power\".",
+            // ],
             relationships: [
                 { Yoni: "They met during the incident at [[Bar‘N’Arcades]]. They seem to get along great because they're both money-hungry. Paul loves showing him all kinds of cool and unusual stuff that comes through the shop." },
-                { Roy: "The part-timer at his shop. Paul looks out for him a lot, and since Roy loves antique weapons, Paul often teaches him about antique mechanics and how to appraise them." },
-                { Blade: "Blade helped him out at [[Bar‘N’Arcades]], and Paul now treats him as one of his favorite regulars." },                
+                { Blade: "A kid that helped him out at [[Bar‘N’Arcades]]. Paul treats him as one of his favorite regulars." },                
+                { Roy: "The part-timer at his shop. Paul looks out for him a lot, and since Roy loves antique weapons, Paul often teaches him about antique mechanics and how to appraise them." },                
                 { Leon: "They met when Leon came to the shop to pawn something and the two hit it off right away. They seem to be roasting each other constantly." },
             ],                     
         },
