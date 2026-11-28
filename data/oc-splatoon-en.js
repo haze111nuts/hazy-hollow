@@ -650,7 +650,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Dorothy" : { 
             name: "Dorothy",
             summary: [
-                "One of the founders of [[OCTA]]. Born and raised in the [[Octarian Army]], she became an Octoling soldier, but after refusing to follow a certain order from the Army, she was exiled to the outer settlements. There, she took in a young Octarian boy who had been caught up in a local gang fight, and she befriended many other villagers who were unhappy with the Army. They quietly helped each other out while waiting for a chance to escape the Army's harsh society. After DJ Octavio was defeated by Agent 3, she took advantage of the chaos and left [[Octo Valley]] with her friends. They set up camp on [[Mount Nantai]] and officially founded OCTA, opening up a path to the surface for other Octarians who wanted to leave the Army. Since then, she has dedicated herself to leading and running OCTA. She turned an abandoned Army camp on Mount Nantai into a lodge that serves as OCTA's headquarters, and she has been based there ever since.",
+                "One of the founders of [[OCTA]]. Born and raised in the [[Octarian Army]], she became an Octoling soldier, but after refusing to follow a certain order from the Army, she was exiled to the outer settlements. There, she took in a young Octarian boy who had escaped a gang conflict, and she befriended many other villagers who were unhappy with the Army. They quietly helped each other out while waiting for a chance to escape the Army's harsh society. After DJ Octavio was defeated by Agent 3, she took advantage of the chaos and left [[Octo Valley]] with her friends. They set up camp on [[Mount Nantai]] and officially founded OCTA, opening up a path to the surface for other Octarians who wanted to leave the Army. Since then, she has dedicated herself to leading and running OCTA. She turned an abandoned Army camp on Mount Nantai into a lodge that serves as OCTA's headquarters, and she has been based there ever since.",
                 "She is bold, brave and big-hearted, as well as hardworking and optimistic. She knows how to turn grief and anger into motivation, and once she's set on something, she won't back down. She's always the first to stand up for someone who's been treated unfairly, and she never stops encouraging and helping the people around her. She looks out for all the young Octarians who have escaped the Army, keeping an especially close eye on a few of them."
             ],
             notes: [
@@ -705,7 +705,7 @@ const SPLAT_CHARA_DATA_EN = {
                 "是個性格單純、毫無心機的少年，總是憑直覺或本能行動，也因為這樣在戰鬥與運動反應力上有強烈的天賦，在戰場上可以毫不猶豫的做出判斷，是個極為優秀的前鋒戰力。因為成長環境的緣故，他的行為舉止有點像野生動物，還特別喜歡用章魚的姿態行動。社會化程度有些不足，不太理解社會慣常的人際互動模式，陸上語也有點差強人意所以經常出現溝通困難的狀況，但是他的感情很豐沛，對陸上的世界充滿了好奇心。"
             ],
             notes: [
-                "這個角色為合作角色，屬於友人@PAI"
+                "This is a collab OC belongs @PAI.",
             ],
             relationships: [
                 {Blade: "朋友"}
@@ -714,14 +714,14 @@ const SPLAT_CHARA_DATA_EN = {
         "Moyer" : { 
             name: "Moyer",
             summary: [
-                "多蘿希的養子。在地下章魚社會的幫派爭鬥中出生，從一場衝突中倖存的他遇到了剛被章魚軍團放逐到農村的多蘿希，後被對方收養並帶大，母子也在這段期間結識許多想出走的居民，最後他成功和這個團體一起脫離地下，到陸上展開新生活。他是見證OCTA建成的小孩子之一，也被一些元老成員認為是這個自助組織的幸運符。"
+                "Dorothy's adopted son. He was born into an Octarian gang while it was being torn apart by a power struggle between its leaders. Caught in the middle of the conflict, he somehow made it out alive, and he was later found in the outer settlements by Dorothy, who had been exiled there. She took him in and raised him. Over the years, the two got to know many villagers who also wanted to leave, and he eventually made it to the surface with them to start a new life. He was one of the kids who were there when [[OCTA]] was founded, and some of its longtime members see him as the group's lucky charm.",
             ],
             notes: [
-                "這個角色為合作角色，屬於友人@PAI"
+                "This is a collab OC belongs @PAI.",
             ],
             relationships: [
-                {Dorothy: "養母"}
-            ]             
+                { Dorothy: "His adoptive mom." },
+            ]
         },
         "Mei" : { 
             name: "Mei",
