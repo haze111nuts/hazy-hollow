@@ -37,7 +37,7 @@ const SPLAT_CHARA_DATA_EN = {
     "Blade": {
         name: "Blade",
         summary: [
-            "The protagonist of the main story in Splatoon 1. He moved to [[Inkopolis|Inkopolis City]] to live with his dad and sister due to family reasons. He was socially awkward and not very athletic, so he wasn't good at [[Splat Battle|splat games]] and never really fit in. The local teens saw him as the loser kid from out of town and often made fun of him by turning him into online memes. When Captain Cuttlefish secretly put him to the test, he showed quick thinking and resourcefulness and was chosen to become Agent 3 of the [[New Squidbeak Splatoon]]. He then got caught up in conflicts involving the [[Octarian Army]]. By the end of the adventure, he gained confidence and understood his own strengths. Later, he formed the splat team [[BBB]] with a few friends. And thanks to his success as an agent, he became an honorary member of [[OCTA]], and he often works with them as a volunteer.",
+            "The protagonist of the main story in Splatoon 1. He moved to [[Inkopolis|Inkopolis City]] to live with his dad and sister due to family reasons. He was socially awkward and not very athletic, so he wasn't good at [[Splat Battle|splat games]] and never really fit in. The local teens saw him as the loser kid from out of town and often made fun of him by turning him into online memes. When Captain Cuttlefish secretly put him to the test, he showed quick thinking and resourcefulness and was chosen to become Agent 3 of the [[New Squidbeak Splatoon]]. He then found himself up against the [[Octarian Army]]. By the end of the adventure, he gained confidence and understood his own strengths. Later, he formed the splat team [[BBB]] with a few friends. And thanks to his success as an agent, he became an honorary member of [[OCTA]], and he often works with them as a volunteer.",
             "He gets nervous easily and isn't very brave, but he is a great leader with strong sense of justice. Overall, he's a pretty ordinary teenage boy. He's thoughtful and kind, and usually ends up being the peacemaker and the one who does all the hard work. He tends to have bad luck, so he's often seen facepalming or giving a \"why me\" look. After everything he's been through, he really values his friends and family. He apparently knows how to play a little guitar."
         ],
         notes: [
@@ -48,7 +48,7 @@ const SPLAT_CHARA_DATA_EN = {
         ],
         relationships: [
             { Axel: "They met during the events in Splatoon 2, where a misunderstanding made them rivals for a while. They made up in the end and quickly became close friends." },
-            { Edd: "They met during the conflict in the [[Deepsea Metro]]. Edd has never been very friendly and is hard to talk to, but they still help each other out, and Blade has always seen him as a friend." },
+            { Edd: "They met during the events in the [[Deepsea Metro]]. Edd has never been very friendly and is hard to talk to, but they still help each other out, and Blade has always seen him as a friend." },
             { Yoni: "One of the few good friends he made around the time of Splatoon 1. Unlike most kids back then, Yoni never made fun of him. They get along really well and often hang out together." },
             { Xiu: "They met because of Axel. At first Blade wasn't used to how outgoing Xiu was, but they later became close friends. He often helps Xiu and Axel patch things up." },
             { Hannah: "His older sister. Since they lived apart for many years, he doesn't know her very well, and she seems to despise him for various reasons. He's never really known how to get along with her." },
@@ -65,7 +65,7 @@ const SPLAT_CHARA_DATA_EN = {
     "Axel": {
         name: "Axel",
         summary: [
-            "The protagonist of the main story in Splatoon 2. At the beginning, he was hanging out with the wrong crowd, and things got tense between him and his family. After a certain chain of events, he saw Blade as an enemy and chased after him and even agreed to work as Agent 4 of the [[New Squidbeak Splatoon]] just to catch him. Along the way, he got caught up in the conflict with the [[Octarian Army]]. The journey eventually made him rethink the way he had been acting. In the end, he cut ties with his previous friends, cleared things up with Blade, and made peace with his family. Later, he formed the team [[BBB]] with Blade and a few other friends. His family runs a Hawaiian-style restaurant. He helps out sometimes, but usually tries to sneak off.",
+            "The protagonist of the main story in Splatoon 2. At the beginning, he was hanging out with the wrong crowd, and things got tense between him and his family. After a certain chain of events, he saw Blade as an enemy and chased after him and even agreed to work as Agent 4 of the [[New Squidbeak Splatoon]] just to catch him. Along the way, he ended up fighting the [[Octarian Army]]. The journey eventually made him rethink the way he had been acting. In the end, he cut ties with his previous friends, cleared things up with Blade, and made peace with his family. Later, he formed the team [[BBB]] with Blade and a few other friends. His family runs a Hawaiian-style restaurant. He helps out sometimes, but usually tries to sneak off.",
             "He's a loud, rowdy punk who's hot-headed and simple-minded. He gets into fights over the smallest things, so he usually has a bruise or two on his face. Still, he's loyal to his friends, always plays fair, and hates dirty tricks. Deep down, he's a good kid and he especially cares about his grandma. Whenever he gets hurt in a fight, he stays at a friend's place so his grandma doesn't have to see his injuries."
         ],
         notes: [
@@ -244,7 +244,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Roy" : { 
             name: "Roy",
             summary: [
-                "A boy who occasionally showed up on the [[Inkopolis Tower]] leaderboard. One day, he appeared on the street and started harassing Amy, which led to a clash between him and Lance. The two agreed to settle it with a few rounds of splat battles, and Roy's skills shown in the games earned him a spot in [[Royal Flush]]. As the team's long-range player, he has an aim so cold and precise that it can be a little unsettling to watch. He often skips practice without telling anyone.",
+                "A boy who occasionally showed up on the [[Inkopolis Tower]] leaderboard. One day, he started harassing Amy on the street until Lance stepped in. The two agreed to settle it with a few rounds of splat battles, and Roy's skills shown in the games earned him a spot in [[Royal Flush]]. As the team's long-range player, he has an aim so cold and precise that it can be a little unsettling to watch. He often skips practice without telling anyone.",
                 "He barely talks or shows any expression, and he always looks uninterested at team get-togethers. Whenever he does speak, it's usually something very rude and offensive. Other people's feelings mean very little to him, and he constantly looks like he is going to throw a punch or draw a knife at anyone who attempts to mess with him. Apparently, he has a sweet tooth and is often seen snacking or drinking something sugary. He seems to work part-time at a pawnshop in [[Inkopolis|Inkopolis City]], where he helps with repairs in the used weapons section."
             ],
             notes: [
@@ -444,8 +444,8 @@ const SPLAT_CHARA_DATA_EN = {
         "Angelica" : { 
             name: "Angelica",
             summary: [
-                "One of the Godfather's Acolytes and his most trusted subordinates. She was born into a religious community in the deep sea district, and after a horrific incident in her town, the Godfather took her in, raised her and trained her for years. Feeling that her fate had been rewritten for the better, she takes her new life and duties very seriously. The Godfather eventually appointed her as a leader, and she now leads a small team that oversees his operations in [[Inkadia]].",
-                "Her signature weapon is an antique syringe, but she also uses needles, blades and even ancient torture devices. Her knowledge of chemistry makes her the organization's poison specialist, and she often carries out missions with poisoned ink and solvents.",
+                "One of the Godfather's Acolytes and his most trusted subordinates. She was born into a religious community in the deep sea district, where she was said to be able to speak with God and was treated as a chosen child. After a horrific incident at the town's church school, the Godfather took her in, raised her and trained her for years. Feeling that her fate had been rewritten for the better, she takes her new life and duties very seriously. The Godfather eventually appointed her as a leader, and she now leads a small team that oversees his operations in [[Inkadia]].",
+                "Her signature weapon is an antique syringe, but she also uses needles, blades and even ancient torture devices. Her knowledge of chemistry makes her an expert with poisons and drugs, and the Godfather relies on her whenever a job involves them. She often carries out missions with poisoned ink and solvents.",
                 "She comes across as a gloomy and mysterious lady. She rarely shows any expression other than a frown, but she always carries herself with elegance and good manners. She is very intelligent and quick to read a situation, which makes her a reliable leader for her subordinates. She plans every mission carefully and takes great pride in her work. Going undercover is one of her specialties. She has created several identities along with their backstories and outfits."
             ],
             notes: [
@@ -455,10 +455,10 @@ const SPLAT_CHARA_DATA_EN = {
             ],
             relationships: [
                 { "Father Chelon": "The man who gave her a new life. She has sworn eternal loyalty to him. She admires and respects him deeply. Sometimes she shows a sweeter side when she is with him. She calls him \"Father\" or \"Papa\"."},
-                { Lucian: "They met during a clash on a mission and nearly killed each other. They were later put on the same team, where he is both her subordinate and her partner. He's always teasing her, and he's one of the rare people who can get a reaction out of her." },
-                { RJ: "They grew up together under the Godfather's care, and she knows everything about him. He is her subordinate, her partner and somewhat of a family." },
-                { Lance: "She is always wondering whether he has seen through her disguises or not. She knows very well that he will one day become her enemy, yet during her time undercover, she has grown a soft spot for him. This man seems to stir up feelings she'd rather not have."},
-                { Damian: "A newcomer the Godfather assigned to her. She does her best to guide him and make sure he doesn't mess up. He's her subordinate and partner, and sometimes she can't help worrying about him." },
+                { Lucian: "They met on a job where they were working against each other. They nearly killed each other before the Godfather called it off. Later, the two were put on the same team, where he became her subordinate. He's always teasing her, and he's one of the rare people who can get a reaction out of her." },
+                { RJ: "They've known each other since their school days in the deep sea district, and both were later trained by the Godfather in his line of work. Over the years, he's become something close to family, and she knows him better than anyone. He currently operates as her subordinate." },
+                { Lance: "She is always wondering whether he has seen through her disguises. She knows very well that he will one day become her enemy, yet during her time undercover, she has grown a soft spot for him. This man seems to stir up feelings she'd rather not have."},
+                { Damian: "A newcomer the Godfather assigned to her. She does her best to guide him and make sure he doesn't mess up. He's on her team, and sometimes she can't help worrying about him." },
                 // { Leon: "Her work sometimes requires her to meet him at the casino. At first she found him annoying, but over time she realized he's one of the few people she can open up to, and she sometimes lets him see her more vulnerable side. There's always more to their conversations than what's said out loud." }
             ],
             variant: [
@@ -468,68 +468,67 @@ const SPLAT_CHARA_DATA_EN = {
         "Lucian" : { 
             name: "Lucian",
             summary: [
-                "教父先生的親信手下之一，在高領地區活動。於章魚軍團出生所以從小接受軍團的教育與訓練，因各項能力出眾成為了軍團中少數的男性高級幹部，特別擅長通訊網路相關的工程領域。透過一通電話認識教父先生，一番交涉後變成他在軍團中的線人，秘密替對方蒐集情報跟佈設局面。在練魚公司被摧毀之後被對方接到陸上並安排到手下小隊中，至此之後在陸上活動。後來變成安潔的下屬之一。",
-                "經常使用的武器從一次性手機、遙控器、原子筆、打火機到電線都有。擅長通訊設備相關的破解改造和劫持，除了探查以外還經常負責遠程遙控敵人電子設備，如關閉重生點、改寫跳躍定位或竄改監控等。戰力程度不明，但可以知道的是他曾為了讓安潔當上隊長故意放水。",
-                "舉止斯文有禮貌，總是西裝筆挺，做什麼都輕鬆不費力的樣子。表情不明顯但言行舉止經常透露出一點調皮跟好奇的天性。經常用言語調戲同事，特別是對他的上司。"
+                "One of the Godfather's Acolytes, operating in [[Inkadia]]. Born and raised in the [[Octarian Army]], he excelled in every area and became one of the Army's few male high-ranking officers, specializing in communications and network engineering. He first got to know the Godfather through a phone call, and after some negotiating, he became the Godfather's informant inside the Army, secretly gathering intel and steering events in his favor. He left the underground after [[Kamabo Co.]] was destroyed and was picked up by men the Godfather sent as part of the deal. He ended up choosing to keep working for him for many reasons, and he later became one of Angel's subordinates.",
+                "His weapons range from burner phones and remote controls to ballpoint pens, lighters and wires. He is skilled at hacking, modifying and hijacking communication devices. Besides scouting, he is often in charge of taking over enemy electronics remotely, like shutting down spawners, changing Super Jump destinations or tampering with surveillance cameras. He has a habit of holding back on missions so Angel can shine more.",
+                "He comes across as a polite, well-mannered gentleman who is always dressed in a sharp suit. He makes every job look effortless. He keeps a fairly straight face, but anyone who spends some time with him will notice his playful, curious side. He enjoys teasing his coworkers, and his boss, Angel, is his favorite target.",
             ],
             notes: [
-                "他代表的按鈕是Switch2的C鍵，故名字中有c並且對應他的通訊相關專長",
-                "設計初期的代號是「電話男」，因為所有他相關的橋段他都在跟教父講電話",
-                "設定上有加入英國人的概念，而且有蘇格蘭口音，但不確定要怎麼合理解釋所以先當作隱藏設定…"
+                "He represents the Game Chat button on the Nintendo Switch 2, which fits his skill with communications,  with a C in his name",
+                "He was called \"Phone Guy\" during early design stage because he was on the phone with the Godfather in every scene he appeared in.",
+                "Conceptually, he is British, with a Scottish accent.",
             ],
             relationships: [
-                {Angelica: "在一起任務衝突中相遇，差點互相置對方於死地。最後被安排到同隊，是自己的上司。經常不停地用言語戲弄對方，但又會很忠心的遵守所有吩咐。"},/*對她的能力很欣賞，會忠心的遵守所有吩咐。經常不停地用言語戲弄對方，可見對她很是喜愛。稱呼她為「大小姐」或「我的小姐」*/
-                {"Father Chelon": "上司的上司，算是利益關係，認為他是很有趣的大人物。不知道是被他的控權的能力還是談判的技術所吸引，總之很樂意為他效勞。"},/*路西恩是少數敢和對方開玩笑跟回嘴的人。*/
-                {RJ: "教父先生安排給自己的伙伴之一。認為跟對方合作起來很輕鬆。看他跟安潔關係親近而更想多多認識。有時會追著他問各種問題，差點沒把對方給煩死。"},
-                {Damian: "教父先生安排給自己的伙伴之一。早在以前在[[章魚軍團|軍團]]時就一直因為工作需要而觀察對方，所以比大部分的人都還瞭解他。也是路西恩經常調戲的對象之一。"}
+                { Angelica: "They met on a job where they were working against each other. They nearly killed each other before the Godfather called it off. Later, the two were put on the same team, with her as his boss. He never stops teasing her, but he faithfully follows every order she gives." },
+                { "Father Chelon": "The man Lucian ultimately answers to. Their relationship is mostly a deal that pays off for both of them, but Lucian has also come to admire him, and he finds working for him far more interesting than serving the [[Octarian Army|Army]] ever was. He's more than happy to do whatever the Godfather asks." },
+                { RJ: "A fellow Acolyte the Godfather assigned to work with him. He finds RJ easy to work with. Seeing how close RJ is to Angel only makes him more curious about them. He frequently follows him around asking all sorts of questions, nearly driving him up the wall." },
+                { Damian: "A fellow Acolyte the Godfather assigned to work with him. Back in the [[Octarian Army|Army]], Lucian had to keep an eye on him for work, so he knows him better than most people do. He apparently also loves to tease him." },
             ],
-            variant:[
-                {work: "常駐工作裝"}
-            ]            
+            variant: [
+                { work: "Work" },
+            ],      
         },        
         "RJ" : { 
             name: "RJ",
             summary: [
-                "教父先生的親信手下之一，在高領地區活動。在貧民窟出生，被教父先生撿走並提拔長大。生活沒什麼其他目標所以對執行任務跟跑業務以外的事基本無感。擅長遠距離狙擊，準度嚇死人，是總是潛伏在陰影中的類型。說話完全不看場面經常讓談判往無法控制的方向發展所以通常只被安排需要勞力的任務，是收拾善後專家，可以說是組織裡的最強清潔工兼工具人。是安潔的伙伴，後來變成其下屬之一。",
-                "常用的武器除了組織改造過的古董真槍以及嵌入墨水的特製子彈以外還有剷子、榔頭跟美工刀之類的普通工具。擅長器械管理跟修復，對各種古董槍械的構造很熟悉。",
-                "冷血獵犬系，話不多而且表情超少，做事果斷俐落，沒什麼同理心。直言不諱，不管對誰講話都很不客氣，有點沒耐心，似乎也不太擅長抑制衝動，談判力0。"
+                "A sniper working for the Godfather as one of his Acolytes. The Godfather found him in the slums when he was little and took him in. He grew up attending a church school in the deep sea district, and later started operating in [[Inkadia]]. The job is pretty much all he lives for. He rarely misses a shot and prefers to stay out of sight. Since he's terrible at negotiating, he's usually sent to do work that is more hands-on. He specializes in cleaning up after jobs and is known as the best cleaner the Godfather has. He trained alongside Angel under the Godfather, and he is now one of her subordinates.",
+                "He regularly uses modified antique guns with ink-filled custom bullets. He keeps all his gear in good shape himself and knows antique guns inside and out.",
+                "He comes across as cold and quiet, and he rarely shows any expression. He gets straight to the point in everything he does, whether it's a job or a conversation, which makes him efficient but also very rude. With little patience, little empathy and not much self-control, he's the last person anyone would send to negotiate."
             ],
             notes: [
-                "他代表的按鈕是R鍵，因此以R作為名字開頭",
-                "他比安潔小兩歲",
-                "他的皮膚紋路是由白蝕症造成的"
+                "He represents the R button, which is why his name starts with R.",
+                "He's two years younger than Angel.",
+                "The white patches on his skin are caused by vitiligo."
             ],
             relationships: [
-                {"Father Chelon": "讓自己能獲得人生的人物，非常效忠對方。會全力完成他吩咐的事項。"},
-                {Angelica: "從小就跟對方一起在教父先生的提拔下長大，是伙伴也是某種程度上的家人。後來被安排成其下屬。即便一副不耐煩的樣子還是會聽命一切吩咐。"},                
-                {Lucian: "突然就被安排到同組一起工作，知道他很有本事但實在沒有很喜歡，有時候真想扁下去。"},
-                {Damian: "不靠譜的新人，感覺不適合作這一行。認為要配合他很麻煩。"}
+                { "Father Chelon": "The man who gave him a new life. RJ is extremely loyal to him and will do everything he can to complete any task he's given." },
+                { Angelica: "They've known each other since their school days in the deep sea district, and both were later trained by the Godfather in his line of work. She is now his superior. No matter how annoyed he looks, he still does whatever she asks." },
+                { Lucian: "They were suddenly put on the same team. He knows Lucian is very capable, but he doesn't really like him, and sometimes he just wants to punch him." },
+                { Damian: "An unreliable newcomer who doesn't seem cut out for this line of work. He finds working with him a hassle." }
             ],
-            variant:[
-                {work: "常駐工作裝"},
-                {knight: "工作裝2"}
+            variant: [
+                { work: "Work" }
             ]
         },
         "Damian" : { 
             name: "Damian",
             summary: [
-                "因為某起涉及家人的案件而被嚴重影響原本的生活，無路可走的狀態下只能投靠教父先生的勢力，正式變成他親信手下團的成員之一。是組內的新人，還在花時間習慣工作內容。他脫離了原本的朋友圈並住在一個房車中，有一台重型機車。似乎一直都還在獨自調查那起案件。",
-                "孤狼一匹，個性固執又孤僻，總是眼神兇惡一臉不滿的樣子，老是在想著調查的事情。"
+                "His life was turned upside down by an incident involving his family. With nowhere else to go, he took the help offered by the Godfather and officially became one of his Acolytes. He has been trying to get to the bottom of the case ever since. He cut ties with his old friends and now lives in an RV, he's also got a black motorcycle.",
+                "He comes across as an edgy, stubborn loner. He's almost always glaring, looks annoyed at everything, and rarely thinks about anything other than the investigation.",
             ],
             notes: [
-                "他的名字是安潔給的",
-                "他比安潔小兩歲",
+                "His name was given to him by Angel.",
+                "He's two years younger than Angel.",
             ],
             relationships: [
-                {Angelica: "是上司，會聽從她的命令跟指導。每次都可以被她的身手跟表現震驚到。"},
-                {Lucian: "手下同事，有認出他是[[章魚軍團|軍團]]裡的人。感覺他有點討人厭。"},
-                {RJ: "手下同事，並沒有很和的來，除了工作需要以外不會互動。"},
-                {"Father Chelon": "為了調查才協助，除此以外沒有並沒有想要替他賣命的意願。寧願替安潔工作也不想替他工作。"},
+                { Angelica: "His boss. He follows her orders and guidance, and he's amazed every time he sees her in action." },
+                { Lucian: "A fellow Acolyte. Damian recognized him as someone from the [[Octarian Army|Army]] and finds him a little annoying." },
+                { RJ: "A fellow Acolyte. They don't really get along and only interact when work requires it." },
+                { "Father Chelon": "He only helps the Godfather for the sake of his investigation and has no intention of risking his life for him. He'd much rather take orders from Angel than from the Godfather himself." },
             ],
-            variant:[
-                {work: "常駐工作裝"},
-                {rider: "重機騎士"}
-            ]
+            variant: [
+                { work: "Work" },
+                { rider: "Biker" },
+            ],
         },
         "Susie" : { 
             name: "Susie",
