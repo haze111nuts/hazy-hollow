@@ -774,7 +774,9 @@ const SPLAT_CHARA_DATA_EN = {
         "Octavio" : { 
             name: "Octavio",
             summary: [
-                "章魚軍團的領導人，自從多年前章魚戰敗後就一直計畫著入侵陸上，因此三番兩次計畫擄走電池鯰魚用來當兵器能源。看起來是個嚴苛又兇狠的軍人老頭，實際上他非常在乎自己的人民。"
+                "The leader of the [[Octarian Army]]. Ever since the Octarians lost the Great Turf War many years ago, he has been planning to invade the surface, and he has tried more than once to steal the Great Zapfish to power his weapons. Around the time of Splatoon 2, the arrival of a certain outsider sparked his interest in music, and he started mixing his own tracks and performing live sets. After that, he changed his title from \"Shogun\" to \"DJ\".",
+                "He comes across as a strict, fierce old military man, but he actually cares a lot about his people.",
+                "Unlike other Octarians, he doesn't seem to be able to take on a humanoid form. It is said to be due to an injury from the war.",
             ]
         },
         "Marina" : { 
