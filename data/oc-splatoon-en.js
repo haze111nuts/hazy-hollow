@@ -705,7 +705,7 @@ const SPLAT_CHARA_DATA_EN = {
                 "He's a simple, honest boy with no hidden agenda, and he tends to act on instinct. That gives him amazing reflexes in battle and sports, and he never hesitates on the battlefield, which makes him an excellent frontline player. Because of how he grew up, he behaves a lot like a stray cat, and he especially likes moving around in his octopus form. He isn't used to how people normally interact, and he can't speak the Inkling language very well yet, so he often has trouble getting his point across.Still, he's very open with his feelings and curious about everything on the surface."
             ],
             notes: [
-                "This is a collab OC belongs @PAI.",
+                "This character is a collab OC that belongs to @PAI.",
             ],
             relationships: [
                 { Blade: "His friend and roommate." },
@@ -717,7 +717,7 @@ const SPLAT_CHARA_DATA_EN = {
                 "Dorothy's adopted son. He was born into an Octarian gang while it was being torn apart by a power struggle between its leaders. Caught in the middle of the conflict, he somehow made it out alive, and he was later found in the outer settlements by Dorothy, who had been exiled there. She took him in and raised him. Over the years, the two got to know many villagers who also wanted to leave, and he eventually made it to the surface with them to start a new life. He was one of the kids who were there when [[OCTA]] was founded, and some of its longtime members see him as the group's lucky charm.",
             ],
             notes: [
-                "This is a collab OC belongs @PAI.",
+                "This character is a collab OC that belongs to @PAI.",
             ],
             relationships: [
                 { Dorothy: "His adoptive mom." },
@@ -726,31 +726,31 @@ const SPLAT_CHARA_DATA_EN = {
         "Mei" : { 
             name: "Mei",
             summary:[
-                "愛妲的養女，小名是小莓。在某名研究員秘密主導的基因遺傳實驗中誕生，後來在一場實驗室意外中被愛妲給撿到，之後在愛妲的藏匿之下她們一起到了地下章魚社會的平民農村區域避風頭，在那邊受到了秘密脫逃團體的幫助和扶養，之後在同夥的協助下終於成功到了陸上展開新生活。她是見證OCTA建成的小孩子之一。後來她進入了V8科研中心作實習生，還被瑠璃博士安排成助手。",
-                "個性內向容易害羞，是個乖巧也很溫馴的女孩子。同時好奇心很重，對學習特別有天分也很上進。她有驚人的圖像記憶力，能記住所有看過的人事物。"
+                "Ada's adopted daughter. She was born from a genetic experiment secretly run by a researcher, and Ada found her in the aftermath of a lab accident. Ada kept her hidden from the Army and managed to get her to the outer settlements, where a secret group planning to escape helped raise her. With their help, the two eventually made it to the surface. She was one of the kids who were there when [[OCTA]] was founded. After finishing school, she became an intern at the [[Vector 8 Research Institute]], where Dr. Lapis took her on as her assistant.",
+                "She's a shy girl who gets nervous easily and doesn't talk much, but she's always polite and well-behaved. She's also very curious and a quick learner, and she takes her studies seriously. On top of that, she has an incredible photographic memory and can remember everything she's ever seen.",
             ],
             notes: [
-                "這個角色為合作角色，屬於友人@奈奈"
+                "This character is a collab OC that belongs to @奈奈.",
             ],
             relationships: [
-                {Ada: "養母，被撫養長大並帶到陸地上。起初因爲不太熟悉所以有些距離感，但是在長時間的相處之後發現愛妲是真的關心自己。之後也敞開心胸叫她媽媽。"},
-                {Freya: "在陸地上生活一段時間後才相認的姐姐。經常被她拉出門外逛街玩耍，是藍莓的第一個好朋友。 "},
-                {"Dr. Lapis":"在[[V8科研中心]]實習的上司。雖然會偶爾對自己惡作劇稍微有點困擾，但是從她身上確實學到了許多知識。還是會希望她不要把太多雜務交給自己做（？）"}
-            ] 
+                { Ada: "Her adoptive mother. Mei felt a little distant from her at first, but over time she realized how much Ada truly loves about her, and she eventually opened up and started calling her Mom." },
+                { Freya: "Her older sister, whom she only met after living on the surface for a while. Freya is always getting her out of the house to go shopping and have fun, and she's Mei's first real friend." },
+                { "Dr. Lapis": "Her boss at [[Vector 8 Research Institute|V8]]. Her occasional pranks can be a bit much for Mei, but Mei really has learned a lot from her. She sometime wishes Dr. Lapis wouldn't pile so many chores on her." },
+            ],
         },
         "Freya" : { 
             name: "Freya",
             summary: [
-                "小莓的姐姐。她剛被生下來時，她的生母為了不讓她捲入某名研究員的研究計畫而向軍團隱瞞了父方的身分，她後來就像其他章魚女兵一樣從小接受軍團的教育與訓練長大，對雙親的發展毫不知情。她在軍團學院中很受歡迎，很多同期的人都認為她是校花。在軍團學院時期擔任過廣播員。她在軍團逐漸瓦解的那段時間成功離開地下，於陸上展開新生活。",
-                "是個開朗又充滿元氣的女孩。即使身處於紀律嚴苛的軍團，她臉上的笑容也從沒少過，總能為身邊的人帶來活力。是那種被教官唸過後會俏皮的吐舌頭而讓大家印象深刻的女生。個性單純率直，是把情緒都寫在臉上的類型。充滿少女心、愛漂亮，也喜歡收集可愛的飾品，尤其是兔子相關的周邊。最近似乎對攝影拍照也有點興趣，會拉著妹妹一起出去遊玩拍照。"
+                "Mei's older sister. Her mother kept her out of a certain researcher's project by safely handing her over to the [[Octarian Army]] when she was born. She was able to grew up like any other Octoling soldier and never knew what had happened to her parents. At the Army Academy, she was a popular girl, and she worked as the school's PA announcer. She eventually left the underground and started a new life on the surface.",
+                "She is a bubbly, energetic girl. Even under the Army's strict rules, she never stopped smiling, and she always lifts the mood of the people around her. She's the type of girl who would playfully stick her tongue out when getting scolded by an instructor. She's simple and straightforward, and you can always tell how she's feeling. She is a girly girl, she always puts effort into her look, and she collects cute accessories, especially anything with bunnies.",
             ],
             notes: [
-                "這個角色為合作角色，屬於友人@奈奈"
+                "This character is a collab OC that belongs to @奈奈.",
             ],
-            relationships:[
-                {Mei: "抵達陸上後才相認的妹妹。雖然沒有一起成長，但很快就接受了這個家人，兩人相處很融洽，每次看到對方宅在家裡看書都會想拉著她出門玩。"},
-                {Ada: "抵達陸上後相見的養母，一直很疑惑為何她看自己的眼神總是複雜。很感謝她願意撫養自己跟妹妹，常常覺得她的臉色太陰沉所以會策劃各種奇奇怪怪的點子讓她打起精神。"},
-            ]
+            relationships: [
+                { Mei: "Her younger sister, whom she only found out about after arriving at the surface. Even though they didn't grow up together, Freya quickly accepted her as family, and the two get along really well. Whenever she sees Mei holed up at home reading, she tries to get her out of the house." },
+                { Ada: "Her adoptive mother, who tracked her down on the surface. Freya has always wondered why Ada looks at her the way she does. She's grateful to Ada for raising her and Mei, and since Ada always looks so gloomy, Freya keeps coming up with all sorts of wacky and cute ideas to cheer her up." },
+            ],
         },
         "Callie" : { 
             name: "Callie",
