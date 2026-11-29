@@ -498,6 +498,7 @@ const SPLAT_CHARA_DATA_EN = {
             notes: [
                 "He represents the R button, which is why his name starts with R.",
                 "He's two years younger than Angel.",
+                "Conceptually, he is Australian and has an Australian accent.",
                 "The white patches on his skin are caused by vitiligo."
             ],
             relationships: [
@@ -639,14 +640,18 @@ const SPLAT_CHARA_DATA_EN = {
         "Alan" : { 
             name: "Alan",
             summary: [
-                "某家賭場的人員。"
+                "A staff member at the Brine Springs Hotel & Casino. His work mostly involves planning special events, looking after VIP guests and handling security, and he has also hosted a few auctions. He doesn't seem to be around very often, but whenever the hotel holds a special banquet, he's usually there directing and coordinating everything.",
+                "He comes across as a serious, professional young man who is all business, and he shows no interest in parties, small talk or having fun. Safety always comes first for him, which makes him a dependable security guard. He's also deeply chivalrous, like a true knight.",
             ],
             notes: [
                 "Conceptually, he is Australian and has an Australian accent.",
             ],
             relationships: [
-                {Leon: "同事，成天罵。"}
-            ],            
+                { "Father Chelon": "Alan seems to know that he's the important figure behind the hotel and respects him deeply." },
+                { Leon: "A coworker at the casino. Alan doesn't want to waste his breath on him, but he can't help chewing him out all the time." },
+                { Lance: "They know each other from the hotel's major events, where the [[Inkopolis|Inkopolis City]] police are sometimes called in to help with security. For some reason, Alan gets unusually nervous whenever their eyes meet." },
+                { Minerva: "They know each other from the hotel's major events, where the [[Inkopolis|Inkopolis City]] police are sometimes called in to help with security. She keeps giving him starry-eyed looks, which he finds a bit troublesome." }
+            ],          
         },
         "Dorothy" : { 
             name: "Dorothy",
