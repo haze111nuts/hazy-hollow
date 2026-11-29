@@ -54,7 +54,7 @@ const SPLAT_CHARA_DATA_EN = {
             { Hannah: "His older sister. Since they lived apart for many years, he doesn't know her very well, and she seems to despise him for various reasons. He's never really known how to get along with her." },
             { Lance: "They met once when Lance came over to see Hannah, but didn't interact much. After seeing Lance play in matches, Blade came to really look up to him, and gets so nervous around him that he can't talk normally." },
             { Noir: "A boy he met while helping [[Octarians]] escape from underground. Seeing that Noir was very wary and had nowhere to go, Blade took him in and helped him adjust to life on the surface. They became good friends and are like family now, though Blade sometimes accidentally treats him like a pet." },
-            { "Captain Cuttlefish": "At first Blade thought he was a weird old geezer with strange behavior, but after a few years of agent work, he slowly realized the Captain had been helping him grow the whole time. He cares about him a lot and sees him as family." }
+            { Cuttlefish: "At first Blade thought he was a weird old geezer with strange behavior, but after a few years of agent work, he slowly realized the Captain had been helping him grow the whole time. He cares about him a lot and sees him as family." }
         ],
         variant: [
             { casual: "Casual" },
@@ -220,7 +220,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Minerva" : { 
             name: "Minerva",
             summary: [
-                "Edd's twin sister, and once an [[Elite Octoling Soldier]] in the [[Octarian Army]]. She was the top of her class and a classic model student, loyal to the Army and hoping to serve for life. When Hannah infiltrated the Army while briefly acting as Agent 3, she defeated Minerva and told her she was \"wasting talent in a shitty place\". Minerva did not take the loss well, and with her brother's influence, she finally decided to join the wave of [[Octarians]] leaving the Army after DJ Octavio was defeated. After moving to the surface, she tracked down Hannah for a rematch, and later joined [[Royal Flush|her team]].",
+                "Edd's twin sister, and once an [[Elite Octoling Soldier]] in the [[Octarian Army]]. She was the top of her class and a classic model student, loyal to the Army and hoping to serve for life. When Hannah infiltrated the Army while briefly acting as Agent 3, she defeated Minerva and told her she was \"wasting talent in a shitty place\". Minerva did not take the loss well, and with her brother's influence, she finally decided to join the wave of [[Octarians]] leaving the Army after Octavio was defeated. After moving to the surface, she tracked down Hannah for a rematch, and later joined [[Royal Flush|her team]].",
                 "She is a hardworking, disciplined and very by-the-book girl. She is not very outspoken and tends to keep complaints to herself. She thinks about life in the Army a lot, but the surface still amazes her, and every now and then her girly, starry-eyed side comes out, especially when she sees something cute or dashing. She has great focus, and once she gets in the zone on the battlefield, she's very hard to defeat.", 
                 "She is very fond of sparkling drinks."
             ],
@@ -310,7 +310,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Viper" : { 
             name: "Viper",
             summary: [
-                "A recurring enemy in the main stories of Splatoon 1 and 2. Born and raised in the [[Octarian Army]], he was a robotics prodigy who was already building his own drones when he was very young. He later became DJ Octavio's personal engineer and designed many weapons specifically for him. He was even given his own lab to develop his machinery. In the main stories, he kept showing up with his latest creations to get in the heroes' way. After the Army fell apart, he got to join [[Vector 8 Research Institute]] with a few other engineers and researchers in the Army, and he is now the lead developer of the Mechanical Engineering Department.",
+                "A recurring enemy in the main stories of Splatoon 1 and 2. Born and raised in the [[Octarian Army]], he was a robotics prodigy who was already building his own drones when he was very young. He later became Octavio's personal engineer and designed many weapons specifically for him. He was even given his own lab to develop his machinery. In the main stories, he kept showing up with his latest creations to get in the heroes' way. After the Army fell apart, he got to join [[Vector 8 Research Institute]] with a few other engineers and researchers in the Army, and he is now the lead developer of the Mechanical Engineering Department.",
                 "He is a cocky, arrogant octoling who is extremely proud of his robots and weapons, and he loves to brag about them. He likes to work alone and rarely leaves his personal lab. He almost never teams up with anyone, since he'd much rather spend his time with his robots. He's also incredibly stubborn and never knows when to quit. When his plans fail, he always comes back with more. He is convinced that there's no hero he can't beat and no bug he can't fix."
             ],
             notes: [
@@ -319,7 +319,7 @@ const SPLAT_CHARA_DATA_EN = {
                 "His personality was inspired by Jack Spicer from Xiaolin Showdown, Dr. Doofenshmirtz from Phineas and Ferb, and Dr. Eggman from the Sonic series."
             ],
             relationships: [
-                { "DJ Octavio": "His boss and his role model in both work and life. Viper has idolized him since he was a kid and follows his orders without a second thought. Ever since becoming his personal engineer, he's always trying to impress him." },
+                { Octavio: "His boss and his role model in both work and life. Viper has idolized him since he was a kid and follows his orders without a second thought. Ever since becoming his personal engineer, he's always trying to impress him." },
                 { Blade: "They met as enemies during the main story in Splatoon 1. Blade never seemed that strong, yet Viper could never beat him, feeling salty about this, he declared Blade his lifelong rival. After facing each other so many times, they've developed an odd kind of friendship, though Viper would never admit to it." },
                 { Axel: "They met as enemies during the main story in Splatoon 2. Both are stubborn and hate losing, so they argue nonstop whenever they run into each other. Viper thinks of him as a cheap knockoff of Agent 3." },
                 { Tighe: "They've known each other since their [[Octarian Army|Army]] days and now work in different departments at [[Vector 8 Research Institute|V8]], so they often end up in the same meetings. Maybe it's because they're both elite engineers, they get along surprisingly well." }
@@ -364,7 +364,7 @@ const SPLAT_CHARA_DATA_EN = {
             ],
             relationships: [
                 { Edd: "They were classmates back in the [[Octarian Army|Army]]. She thought what he was doing was amazing, so she followed him everywhere and called him 'senpai'. They lost contact after the events in the Deepsea Metro, and when they finally met again, she was shocked to find that he wanted nothing to do with her." },
-                { Viper: "She knows he was DJ Octavio's personal engineer and really admires him. She keeps trying to talk robots with him, but he always shuts her out. Though that doesn't stop her from trying. One of the things on her bucket list is developing a video game with him." },
+                { Viper: "She knows he was Octavio's personal engineer and really admires him. She keeps trying to talk robots with him, but he always shuts her out. Though that doesn't stop her from trying. One of the things on her bucket list is developing a video game with him." },
                 { Maxwell: "She had seen him around back in the [[Octarian Army|Army]], but they never really talked. They later became coworkers in different departments at [[Vector 8 Research Institute|V8]]. She thinks his work is really impressive and wants to be friends, so she's always coming up to him to chat and say hi. She calls him \"Maxie\"." },
                 { Tighe: "She had heard of him back in the [[Octarian Army|Army]], but they didn't actually meet until she started working at [[Vector 8 Research Institute|V8]]. They became friends after her department was set up, and she often joins in on his hangouts with Maxwell. She thinks Tighe is the MVP of V8." }
             ],
@@ -650,7 +650,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Dorothy" : { 
             name: "Dorothy",
             summary: [
-                "One of the founders of [[OCTA]]. Born and raised in the [[Octarian Army]], she became an Octoling soldier, but after refusing to follow a certain order from the Army, she was exiled to the outer settlements. There, she took in a young Octarian boy who had escaped a gang conflict, and she befriended many other villagers who were unhappy with the Army. They quietly helped each other out while waiting for a chance to escape the Army's harsh society. After DJ Octavio was defeated by Agent 3, she took advantage of the chaos and left [[Octo Valley]] with her friends. They set up camp on [[Mount Nantai]] and officially founded OCTA, opening up a path to the surface for other Octarians who wanted to leave the Army. Since then, she has dedicated herself to leading and running OCTA. She turned an abandoned Army camp on Mount Nantai into a lodge that serves as OCTA's headquarters, and she has been based there ever since.",
+                "One of the founders of [[OCTA]]. Born and raised in the [[Octarian Army]], she became an Octoling soldier, but after refusing to follow a certain order from the Army, she was exiled to the outer settlements. There, she took in a young Octarian boy who had escaped a gang conflict, and she befriended many other villagers who were unhappy with the Army. They quietly helped each other out while waiting for a chance to escape the Army's harsh society. After Octavio was defeated by Agent 3, she took advantage of the chaos and left [[Octo Valley]] with her friends. They set up camp on [[Mount Nantai]] and officially founded OCTA, opening up a path to the surface for other Octarians who wanted to leave the Army. Since then, she has dedicated herself to leading and running OCTA. She turned an abandoned Army camp on Mount Nantai into a lodge that serves as OCTA's headquarters, and she has been based there ever since.",
                 "She is bold, brave and big-hearted, as well as hardworking and optimistic. She knows how to turn grief and anger into motivation, and once she's set on something, she won't back down. She's always the first to stand up for someone who's been treated unfairly, and she never stops encouraging and helping the people around her. She looks out for all the young Octarians who have escaped the Army, keeping an especially close eye on a few of them."
             ],
             notes: [
@@ -764,15 +764,15 @@ const SPLAT_CHARA_DATA_EN = {
                 "A member of the [[Squid Sisters]], the popular idol duo from [[Inkopolis|Inkopolis City]], and Agent 2 of the [[New Squidbeak Splatoon]]. In the main story of Splatoon 1, she was one of the agents who helped Blade on his missions as Agent 3. Around the time of Splatoon 2, she put her idol career on hold to search for the missing Callie, and recruited Axel as Agent 4 to investigate in [[Octo Canyon]]. Once things were resolved, she resumed her idol career and continued her agent work with the New Squidbeak Splatoon."
             ]
         },
-        "Captain Cuttlefish" : { 
-            name: "Captain Cuttlefish",
+        "Cuttlefish" : { 
+            name: "Cuttlefish",
             summary: [
                 "The captain of the [[New Squidbeak Splatoon]]. As a veteran of the Great Turf War, he has been keeping a close eye on what the [[Octarian Army]] is up to. As soon as he caught wind of their new scheme, he formed the New Squidbeak Splatoon with his [[Squid Sisters|two granddaughters]], hoping to stop the [[Octarians]] before they could cause any trouble. He comes across as a twitchy, rather suspicious old man, and it seems that most people don't take him seriously, his granddaughters included.",
                 "Around the time of Splatoon 1, he saw potential in Blade and decided to train him as Agent 3. Later, he got trapped in the Deepsea Metro along with Edd, but they managed to escape with the others in the end. Around the time of Splatoon 3, he retired and handed his role as captain over to Blade, but he is still closely involved with the New Squidbeak Splatoon."
             ]
         },
-        "DJ Octavio" : { 
-            name: "DJ Octavio",
+        "Octavio" : { 
+            name: "Octavio",
             summary: [
                 "章魚軍團的領導人，自從多年前章魚戰敗後就一直計畫著入侵陸上，因此三番兩次計畫擄走電池鯰魚用來當兵器能源。看起來是個嚴苛又兇狠的軍人老頭，實際上他非常在乎自己的人民。"
             ]
@@ -780,7 +780,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Marina" : { 
             name: "Marina",
             summary: [
-                "A former [[Elite Octoling Soldier]] of the [[Octarian Army]], and one of the many Octarians who left the Army after DJ Octavio was defeated by Agent 3. Upon arriving at the surface, she met Pearl, and the two became friends and ultimately formed the idol duo [[Off the Hook]]. She has been actively helping Octarians who moved to the surface settle into stable lives, and she loves taking part in volunteer events for [[OCTA]]. In the Octo Expansion story, she helped Agent 8 fight against the threat. In the Side Order story, she appears as a special advisor to the [[Vector 8 Research Institute]] and the key stakeholder of the [[Memverse Project]]. The project was originally her concept, which she brought to V8 as a joint research initiative, and she works closely with several of its departments on the platform’s research and development."
+                "A former [[Elite Octoling Soldier]] of the [[Octarian Army]], and one of the many Octarians who left the Army after Octavio was defeated by Agent 3. Upon arriving at the surface, she met Pearl, and the two became friends and ultimately formed the idol duo [[Off the Hook]]. She has been actively helping Octarians who moved to the surface settle into stable lives, and she loves taking part in volunteer events for [[OCTA]]. In the Octo Expansion story, she helped Agent 8 fight against the threat. In the Side Order story, she appears as a special advisor to the [[Vector 8 Research Institute]] and the key stakeholder of the [[Memverse Project]]. The project was originally her concept, which she brought to V8 as a joint research initiative, and she works closely with several of its departments on the platform’s research and development."
             ]
         },
         "Pearl" : { 

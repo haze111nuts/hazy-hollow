@@ -49,8 +49,8 @@ const SPLAT_CHARA_DATA_JP = {
         "Freya"              : { name: "イチゴ" },
         "Callie"             : { name: "アオリ" },
         "Marie"              : { name: "ホタル" },
-        "Captain Cuttlefish" : { name: "アタリメ司令" },
-        "DJ Octavio"         : { name: "DJタコワサ将軍" },
+        "Cuttlefish"         : { name: "アタリメ司令" },
+        "Octavio"            : { name: "DJタコワサ将軍" },
         "Marina"             : { name: "イイダ" },
         "Pearl"              : { name: "ヒメ" }
 };

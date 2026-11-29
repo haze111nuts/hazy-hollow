@@ -54,8 +54,8 @@ const SPLAT_CHARA_COMMON_DATA = {
     "Freya"              : { color: "#c75564", type: "collab" },
     "Callie"             : { color: "#e944cd", type: "npc" },
     "Marie"              : { color: "#9ddd4a", type: "npc" },
-    "Captain Cuttlefish" : { color: "#b8a378", type: "npc" },
-    "DJ Octavio"         : { color: "#9c1b62", type: "npc" },
+    "Cuttlefish"         : { color: "#b8a378", type: "npc" },
+    "Octavio"            : { color: "#9c1b62", type: "npc" },
     "Marina"             : { color: "#29ca87", type: "npc" },
     "Pearl"              : { color: "#e0599a", type: "npc" }
 };
@@ -104,7 +104,7 @@ const SPLAT_GROUP = {
             groupName_en: "New Squidbeak Splatoon",
             groupName_ch: "新噴嘴小隊",
             members: [
-                "Captain Cuttlefish","Callie","Marie","Blade","Axel","Edd","Wade","Elise","Susie"
+                "Cuttlefish","Callie","Marie","Blade","Axel","Edd","Wade","Elise","Susie"
             ]
         },        
         "Squid Sisters" : { 
@@ -169,7 +169,7 @@ const SPLAT_GROUP = {
             groupName_en: "Ex-Octarians",
             groupName_ch: "前章魚軍團成員",
             members: [
-                "DJ Octavio","Marina","Viper","Minerva","Edd","Tighe","Candice","Maxwell","Dr. Lapis","Betty","Ollie","Dorothy","Ada","Lucian","Freya"
+                "Octavio","Marina","Viper","Minerva","Edd","Tighe","Candice","Maxwell","Dr. Lapis","Betty","Ollie","Dorothy","Ada","Lucian","Freya"
             ]
         }
         //,
