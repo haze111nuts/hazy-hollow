@@ -451,6 +451,7 @@ const SPLAT_CHARA_DATA_EN = {
             notes: [
                 "She represents the volume down button. The A in her name can be flipped upside down to become a V (for volume) and a '-'.",
                 "Her nickname is Angel.",
+                "Conceptually, she is Australian and has an Australian accent.",
                 "She's the same age as Lance."
             ],
             relationships: [
@@ -473,9 +474,9 @@ const SPLAT_CHARA_DATA_EN = {
                 "He comes across as a polite, well-mannered gentleman who is always dressed in a sharp suit. He makes every job look effortless. He keeps a fairly straight face, but anyone who spends some time with him will notice his playful, curious side. He enjoys teasing his coworkers, and his boss, Angel, is his favorite target.",
             ],
             notes: [
-                "He represents the Game Chat button on the Nintendo Switch 2, which fits his skill with communications,  with a C in his name",
+                "He represents the Game Chat button on the Nintendo Switch 2. The C in his name also fits his skill with communications.",
                 "He was called \"Phone Guy\" during early design stage because he was on the phone with the Godfather in every scene he appeared in.",
-                "Conceptually, he is British, with a Scottish accent.",
+                "Conceptually, he is British and speaks with a polished English accent.",
             ],
             relationships: [
                 { Angelica: "They met on a job where they were working against each other. They nearly killed each other before the Godfather called it off. Later, the two were put on the same team, with her as his boss. He never stops teasing her, but he faithfully follows every order she gives." },
@@ -629,7 +630,7 @@ const SPLAT_CHARA_DATA_EN = {
                 "He has a smoking habit and has a hard time quitting."
             ],
             notes: [
-                "Conceptually, he is British, with a Scottish accent.",
+                "Conceptually, he is Scottish and has a Scottish accent.",
             ],
             relationships: [
                 { Paul: "They met when Leon went to Paul's shop to pawn something, and the two hit it off right away. They seem to be roasting each other constantly." },
@@ -641,7 +642,7 @@ const SPLAT_CHARA_DATA_EN = {
                 "某家賭場的人員。"
             ],
             notes: [
-                "他代表的按鈕是音量-鍵，將名字的A顛倒可拆成V（對應volume）跟-",
+                "Conceptually, he is Australian and has an Australian accent.",
             ],
             relationships: [
                 {Leon: "同事，成天罵。"}
