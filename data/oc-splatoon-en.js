@@ -220,7 +220,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Minerva" : { 
             name: "Minerva",
             summary: [
-                "Edd's twin sister, and once an [[Elite Octoling Soldier]] in the [[Octarian Army]]. She was the top of her class and a classic model student, loyal to the Army and hoping to serve for life. When Hannah infiltrated the Army while briefly acting as Agent 3, she defeated Minerva and told her she was \"wasting talent in a shitty place\". Minerva did not take the loss well, and with her brother's influence, she finally decided to join the wave of [[Octarians]] leaving the Army after Octavio was defeated. After moving to the surface, she tracked down Hannah for a rematch, and later joined [[Royal Flush|her team]].",
+                "Edd's twin sister, and once an [[Elite Octoling Soldier]] in the [[Octarian Army]]. She was the top of her class and a classic model student, loyal to the Army and hoping to serve for life. When Hannah infiltrated the Army while briefly acting as Agent 3, she defeated Minerva and told her she was \"wasting talent in a shitty place\". Minerva did not take the loss well, and with her brother's influence, she finally decided to join the wave of [[Octarians]] leaving the Army after Octavio was defeated. After moving to the surface, she tracked down Hannah for a rematch, and later joined [[Royal Flush|her team]]. A few years later, she went to the police academy, and she appears as a police officer later in the story.",
                 "She is a hardworking, disciplined and very by-the-book girl. She is not very outspoken and tends to keep complaints to herself. She thinks about life in the Army a lot, but the surface still amazes her, and every now and then her girly, starry-eyed side comes out, especially when she sees something cute or dashing. She has great focus, and once she gets in the zone on the battlefield, she's very hard to defeat.", 
                 "She is very fond of sparkling drinks."
             ],
@@ -451,7 +451,7 @@ const SPLAT_CHARA_DATA_EN = {
             notes: [
                 "She represents the volume down button. The A in her name can be flipped upside down to become a V (for volume) and a '-'.",
                 "Her nickname is Angel.",
-                "Conceptually, she is Australian and has an Australian accent.",
+                "She has a noticeable Australian accent.",
                 "She's the same age as Lance."
             ],
             relationships: [
@@ -476,7 +476,7 @@ const SPLAT_CHARA_DATA_EN = {
             notes: [
                 "He represents the Game Chat button on the Nintendo Switch 2. The C in his name also fits his skill with communications.",
                 "He was called \"Phone Guy\" during early design stage because he was on the phone with the Godfather in every scene he appeared in.",
-                "Conceptually, he is British and speaks with a polished English accent.",
+                "He speaks with a refined, polished English accent.",
             ],
             relationships: [
                 { Angelica: "They met on a job where they were working against each other. They nearly killed each other before the Godfather called it off. Later, the two were put on the same team, with her as his boss. He never stops teasing her, but he faithfully follows every order she gives." },
@@ -498,7 +498,7 @@ const SPLAT_CHARA_DATA_EN = {
             notes: [
                 "He represents the R button, which is why his name starts with R.",
                 "He's two years younger than Angel.",
-                "Conceptually, he is Australian and has an Australian accent.",
+                "He has a slight Australian accent.",
                 "The white patches on his skin are caused by vitiligo."
             ],
             relationships: [
@@ -631,7 +631,7 @@ const SPLAT_CHARA_DATA_EN = {
                 "He has a smoking habit and has a hard time quitting."
             ],
             notes: [
-                "Conceptually, he is Scottish and has a Scottish accent.",
+                "He has a Scottish accent, which he tones down when talking to guests.",
             ],
             relationships: [
                 { Paul: "They met when Leon went to Paul's shop to pawn something, and the two hit it off right away. They seem to be roasting each other constantly." },
@@ -641,10 +641,10 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Alan",
             summary: [
                 "A staff member at the Brine Springs Hotel & Casino. His work mostly involves planning special events, looking after VIP guests and handling security, and he has also hosted a few auctions. He doesn't seem to be around very often, but whenever the hotel holds a special banquet, he's usually there directing and coordinating everything.",
-                "He comes across as a serious, professional young man who is all business, and he shows no interest in parties, small talk or having fun. Safety always comes first for him, which makes him a dependable security guard. He's also deeply chivalrous, like a true knight.",
+                "He comes across as a serious young man who always keeps things professional, and he shows no interest in parties, small talk or having fun. When it comes to security, he never cuts corners, and he always makes sure all the rules are followed. He's also deeply chivalrous, like a true knight.",
             ],
             notes: [
-                "Conceptually, he is Australian and has an Australian accent.",
+                "He has a slight Australian accent.",
             ],
             relationships: [
                 { "Father Chelon": "Alan seems to know that he's the important figure behind the hotel and respects him deeply." },
