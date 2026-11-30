@@ -86,6 +86,8 @@ const SPLAT_CHARA_COMMON_DATA = {
 //                spaces → "-", e.g. team/royal-flush.png); a striped
 //                placeholder shows until that file exists.
 //                A 3:4 portrait fits the frame best.
+//   cardStyle: "tag"     the team's cards use the Dark tag style instead
+//                of the Polaroid (see oc-splatoon.css)
 //   color: "#7c9473"     tints the board and the photo placeholder.
 //                Muted colors work best (the board uses a light mix
 //                of it). Without it the board is neutral grey.
@@ -171,6 +173,7 @@ const SPLAT_GROUP = {
             groupName_en: "The Acolytes",
             groupName_ch: "親信使者",
             color: "#6c584c",
+            cardStyle: "tag",
             members: [
                 "Angelica", "Lucian", "RJ", "Damian"
             ]            
@@ -179,6 +182,7 @@ const SPLAT_GROUP = {
             groupName_en: "Splatter Club",
             groupName_ch: "飛濺俱樂部",
             color: "#b08968",
+            cardStyle: "tag",
             members: [
                 "", "Zarah", "Hannah", ""
             ]            

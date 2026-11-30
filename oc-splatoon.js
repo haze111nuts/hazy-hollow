@@ -57,10 +57,82 @@ function splatVariantSrc(name, id) {
 // team art (the photo on each team board): the group's `art` field,
 // else img/splatoon/team/<groupName_en>.png   e.g. team/royal-flush.png
 // Until the file exists, a striped placeholder photo is shown.
+//
+// SHOW_TEAM_ART: false hides the photo on every board for now (the
+// cards then use the board's full width). Set it to true to bring
+// the photos back.
+const SHOW_TEAM_ART = false;
 const SPLAT_TEAM_DIR = "img/splatoon/team/";
 function splatTeamArtSrc(group) {
   return group.art || `${SPLAT_TEAM_DIR}${splatSlug(group.groupName_en)}${SPLAT_IMG_EXT}`;
 }
+
+// ===========================================================
+// INK SPLASH — the splat of the character's color that lands on a
+// card's bottom-right corner on hover.
+//
+// It's an SVG made only of circles: a round body, "arms" (a small
+// neck circle + a bulb at the tip) and loose droplets. A "goo"
+// filter (#splat-goo, added to the page below) melts the circles
+// together so the edges come out smooth like liquid.
+//
+// The splat is drawn in a 120 x 120 box with its middle at (60, 60).
+// Angles are in degrees: 0 = right, 90 = down, 180 = left, -90 = up.
+// Only its top-left part shows on the card (the rest is past the
+// card's corner), so arms/drops between about -180 and -90 matter most.
+//
+// SPLAT_ARMS:  [angle, distance of the bulb from the middle, neck size, bulb size]
+// SPLAT_DROPS: [angle, distance from the middle, size]
+// (sizes are circle radiuses; the body is three circles of ~26–31)
+//
+// Splash size / position on the card: .splat-splash in oc-splatoon.css
+// ===========================================================
+const SPLAT_ARMS = [
+  [-170, 40, 4, 5.9], [-142, 43, 3.6, 5], [-118, 39, 4, 5.9], [-95, 44, 3.6, 4.5],
+  [-70, 41, 4, 5.4], [-45, 43, 3.6, 5], [-20, 40, 4, 5.9], [5, 44, 3.6, 4.5],
+  [30, 41, 4, 5.4], [58, 43, 3.6, 5], [85, 40, 4, 5.9], [112, 44, 3.6, 4.5],
+  [140, 41, 4, 5.4], [165, 43, 3.6, 5]
+];
+const SPLAT_DROPS = [
+  [-157, 53, 2.7], [-130, 57, 2], [-106, 52, 3.1], [-82, 58, 2.2], [-57, 54, 2.7],
+  [-32, 57, 1.8], [-8, 53, 2.9], [18, 58, 2.2], [44, 54, 2.7], [70, 57, 2],
+  [98, 53, 3.1], [126, 58, 2.2], [152, 54, 2.7], [178, 57, 2], [-120, 64, 1.4],
+  [-60, 65, 1.6], [-15, 66, 1.4]
+];
+
+// builds the splash SVG from the two lists above (once, shared by all cards).
+// Each arm / drop gets --dx/--dy: how far it is from the middle, so the
+// "spread" animation can slide it out from the centre.
+const SPLAT_SPLASH_SVG = (() => {
+  const C = 60;
+  const at = (deg, r) => [C + r * Math.cos(deg * Math.PI / 180), C + r * Math.sin(deg * Math.PI / 180)];
+  const n = (v) => v.toFixed(1);
+  const body = '<circle cx="60" cy="60" r="31"/><circle cx="54" cy="66" r="27"/><circle cx="67" cy="54" r="26"/>';
+  const arms = SPLAT_ARMS.map(([deg, dist, neck, bulb]) => {
+    const [nx, ny] = at(deg, dist * 0.68);
+    const [hx, hy] = at(deg, dist);
+    return `<g class="splat-splash-arm" style="--dx:${n(C - hx)}px;--dy:${n(C - hy)}px">` +
+      `<circle cx="${n(nx)}" cy="${n(ny)}" r="${neck}"/><circle cx="${n(hx)}" cy="${n(hy)}" r="${bulb}"/></g>`;
+  }).join("");
+  const drops = SPLAT_DROPS.map(([deg, dist, size]) => {
+    const [x, y] = at(deg, dist);
+    return `<circle class="splat-splash-drop" style="--dx:${n(C - x)}px;--dy:${n(C - y)}px" cx="${n(x)}" cy="${n(y)}" r="${size}"/>`;
+  }).join("");
+  return `<svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><g filter="url(#splat-goo)" fill="currentColor">${body}${arms}${drops}</g></svg>`;
+})();
+
+// the "goo" filter: blurs the circles together, then sharpens the edge back up.
+// stdDeviation (3.2) = how much nearby circles melt together;
+// "22 -9" = how sharp the edge is.
+const SPLAT_GOO_FILTER = `
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="splat-goo" x="-20%" y="-20%" width="140%" height="140%">
+        <feGaussianBlur in="SourceGraphic" stdDeviation="3.2" result="blur"/>
+        <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/>
+      </filter>
+    </defs>
+  </svg>`;
 
 // grid thumbnail: `thumb` field, else the first outfit, else <name>.png
 function splatThumbSrc(name, chara) {
@@ -70,6 +142,9 @@ function splatThumbSrc(name, chara) {
 }
 
 document.addEventListener("DOMContentLoaded", () => {
+  // the filter the ink splash uses (see INK SPLASH near the top)
+  document.body.insertAdjacentHTML("beforeend", SPLAT_GOO_FILTER);
+
   const grid = document.getElementById("splat-grid");
   const viewButtons = document.querySelectorAll(".splat-view-btn");
   if (!grid || typeof SPLAT_CHARA_COMMON_DATA === "undefined") return;
@@ -314,6 +389,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <button class="splat-card${typeClass(chara)}" type="button" data-name="${escapeHtml(name)}" style="--chara:${chara.color}">
         ${ribbonHtml(chara)}
         ${thumbHtml(name)}
+        <span class="splat-splash-box" aria-hidden="true"><span class="splat-splash">${SPLAT_SPLASH_SVG}</span></span>
         <span class="splat-card-name">${escapeHtml(charaName(name))}</span>
       </button>
     `;
@@ -353,13 +429,13 @@ document.addEventListener("DOMContentLoaded", () => {
     // board color: the group's `color` field (data/oc-splatoon-common.js)
     const tint = group && group.color ? `;--team:${escapeHtml(group.color)}` : "";
     return `
-      <section class="splat-group" style="--i:${i}${tint}">
+      <section class="splat-group${group && group.cardStyle === "tag" ? " splat-group--tag" : ""}" style="--i:${i}${tint}">
         <div class="splat-group-water" aria-hidden="true"><span>${escapeHtml(waterText || title)}</span></div>
         <header class="splat-group-header">
           <h2 class="splat-group-name">${heading}</h2>
         </header>
-        <div class="splat-group-body${group ? " has-photo" : ""}">
-          ${group ? teamPhotoHtml(group) : ""}
+        <div class="splat-group-body${group && SHOW_TEAM_ART ? " has-photo" : ""}">
+          ${group && SHOW_TEAM_ART ? teamPhotoHtml(group) : ""}
           <div class="splat-card-grid">
             ${names.map(cardHtml).join("")}
           </div>

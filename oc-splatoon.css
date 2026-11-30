@@ -275,24 +275,31 @@ html.is-scroll-locked body {
   align-items: start;
 }
 
+/* ===========================================================
+   CARD STYLE: POLAROID
+   An instant photo pinned to the board: off-white frame, square
+   picture, the name hand-written in marker with a stroke of the
+   character's color under it, and tape tinted in their color.
+   (Another style, "Dark tag", is saved — commented out — right
+   below this section.)
+   =========================================================== */
 .splat-card {
   font: inherit;
   color: inherit;
-  /* half see-through dark card, so the big faded team name behind it
-     is dimmed. Darkness: the 55% (higher = more solid). */
-  --card-bg: color-mix(in srgb, #3a3a3a 55%, transparent);
+  position: relative;
+  --card-bg: #f2efe6;              /* the photo frame */
   background: var(--card-bg);
   border: 0;
-  border-radius: 18px;
-  padding: 0.6rem 0.6rem 0.8rem;
+  border-radius: 2px;
+  padding: 8px 8px 0;
   cursor: pointer;
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  gap: 0.6rem;
-  transition: transform 0.2s cubic-bezier(.34,1.4,.64,1), background 0.2s ease, box-shadow 0.2s ease;
+  gap: 0;
+  transition: transform 0.2s cubic-bezier(.34,1.4,.64,1), box-shadow 0.2s ease;
   /* sticky-note tilt: each card leans a little (pattern repeats every
-     5 cards); hovering straightens it up. Tweak the degrees below. */
+     5 cards). Tweak the degrees below. */
   --tilt: 0deg;
   transform: rotate(var(--tilt));
   box-shadow: 0 6px 14px rgba(0,0,0,0.28);
@@ -303,62 +310,184 @@ html.is-scroll-locked body {
 .splat-card:nth-child(5n+4) { --tilt: 3deg; }
 .splat-card:nth-child(5n)   { --tilt: -2deg; }
 
+/* hover — "lift off": the card keeps its tilt, rises a little off the
+   board and grows slightly, with a bigger, softer shadow underneath.
+   Tweak: rise (-6px), grow (1.03), shadow (18px / 30px / 0.45). */
 .splat-card:hover,
-.splat-card:focus-visible {
-  transform: rotate(0deg) translateY(-4px) scale(1.04);
+.splat-card:focus-visible,
+.splat-card.is-open {          /* is-open: its profile is showing */
+  transform: rotate(var(--tilt)) translateY(-6px) scale(1.03);
   background: var(--card-bg);
-  box-shadow: 0 10px 24px rgba(0,0,0,0.3);
+  box-shadow: 0 18px 30px rgba(0,0,0,0.45);
   outline: none;
+  z-index: 3;                 /* above the cards next to it */
 }
 
-/* accent — "ink fill":
-   a thin ring in the character's color at rest; on hover the
-   character's color rises up from the bottom and fills the card
-   behind the picture and name.
-   Tweak: resting ring strength (70%), fill strength (--ink-strength),
-   fill speed (0.35s in the transition). */
-.splat-card {
-  position: relative;
-  --ink-strength: 55%;
-  --ink: color-mix(in srgb, var(--chara) var(--ink-strength), transparent);
-}
-
-/* keep the picture, name and ribbon above the ink */
+/* picture, splash, name and ribbon stack in this order */
 .splat-card > * {
   position: relative;
   z-index: 1;
 }
 
-.splat-card::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  box-shadow: inset 0 0 0 2px color-mix(in srgb, var(--chara) 70%, transparent);
-  background: linear-gradient(var(--ink), var(--ink)) bottom / 100% 0% no-repeat;
-  transition: background-size 0.35s cubic-bezier(.3,.7,.3,1), box-shadow 0.2s ease;
-}
-
-.splat-card:hover::before,
-.splat-card:focus-visible::before,
-.splat-card.is-open::before {   /* is-open: its modal is showing */
-  background-size: 100% 100%;
-  box-shadow: inset 0 0 0 2px var(--chara);
-}
-
-/* reserved slots have no character, so no accent */
-.splat-card--reserved::before { display: none; }
-
-@media (prefers-reduced-motion: reduce) {
-  .splat-card::before { transition: none; }
+.splat-card .splat-thumb {
+  border-radius: 0;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.08);
 }
 
 .splat-card-name {
-  font-weight: 700;
-  font-size: 0.95rem;
+  font-family: "Permanent Marker", "Nunito", sans-serif;
+  font-weight: 400;
+  font-size: 1.05rem;
+  line-height: 1;
+  color: #2a2a2a;
   text-align: center;
-  line-height: 1.2;
+  padding: 0.55rem 0.2rem 0.7rem;
+  /* a soft halo so the name stays readable over the ink splash */
+  /* text-shadow: 0 0 3px var(--card-bg), 0 0 6px var(--card-bg); */
+  /* outline color: the frame color at 60% — lower = more see-through */
+  --name-outline: color-mix(in srgb, var(--card-bg) 60%, transparent);
+
+  text-shadow:
+    1.5px 0 0 var(--name-outline), -1.5px 0 0 var(--name-outline),
+    0 1.5px 0 var(--name-outline), 0 -1.5px 0 var(--name-outline),
+    1px 1px 0 var(--name-outline), -1px 1px 0 var(--name-outline),
+    1px -1px 0 var(--name-outline), -1px -1px 0 var(--name-outline);
+
+}
+.splat-card > .splat-card-name { z-index: 3; }   /* above the splash */
+
+/* the stroke of the character's color under the name */
+.splat-card:not(.splat-card--reserved) .splat-card-name::after {
+  content: "";
+  display: block;
+  width: 34%;
+  height: 3px;
+  margin: 0.35rem auto 0;
+  border-radius: 2px;
+  background: var(--chara);
+}
+
+/* tape tinted with the character's color (the tape itself is set up
+   with the team board, see .splat-team-photo::after) */
+.splat-card:not(.splat-card--reserved)::after {
+  background: color-mix(in srgb, var(--chara) 45%, rgba(255,255,255,0.35));
+  opacity: 0.85;
+}
+
+/* ---------- hover accent: INK SPLASH ----------
+   A splat of the character's color lands on the card's bottom-right
+   corner ("spread": a blob lands, then its arms and drops run outward).
+   It stays while the card's profile is open, like the lift.
+   Its shape is set in oc-splatoon.js (SPLAT_ARMS / SPLAT_DROPS).
+   Tweak here: size (width 95%), position (right / bottom — more
+   negative = further past the corner, so less of it shows), speed
+   (the transition times). */
+.splat-card > .splat-splash-box {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;              /* cut off at the card's edge */
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 2;
+}
+.splat-splash {
+  position: absolute;
+  width: 95%;
+  aspect-ratio: 1;
+  right: -34%;
+  bottom: -30%;
+  color: var(--chara);
+  transform: scale(0);
+  transform-origin: 85% 85%;
+  transition: transform 0.16s ease-out;
+}
+.splat-splash svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.splat-splash-arm,
+.splat-splash-drop {
+  transform-box: view-box;
+  transform-origin: 60px 60px;
+  transform: translate(var(--dx), var(--dy)) scale(0.4);   /* start at the middle */
+  transition: transform 0.3s cubic-bezier(.2,.9,.3,1.2);
+}
+.splat-card:hover .splat-splash,
+.splat-card:focus-visible .splat-splash,
+.splat-card.is-open .splat-splash { transform: scale(1); }
+.splat-card:hover .splat-splash-arm,
+.splat-card:focus-visible .splat-splash-arm,
+.splat-card.is-open .splat-splash-arm {
+  transform: none;
+  transition-delay: 0.08s;
+}
+.splat-card:hover .splat-splash-drop,
+.splat-card:focus-visible .splat-splash-drop,
+.splat-card.is-open .splat-splash-drop {
+  transform: none;
+  transition: transform 0.38s cubic-bezier(.15,.9,.3,1.15) 0.12s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splat-splash,
+  .splat-splash-arm,
+  .splat-splash-drop { transition: none !important; }
+}
+
+/* ===========================================================
+   CARD STYLE: DARK TAG (per team)
+   A dark ID tag pinned to the board: a bar of the character's color
+   across the top, the name in graffiti marker in their color (turns
+   white when the splash shows), and a push pin instead of tape.
+   Used by teams with  cardStyle: "tag"  in data/oc-splatoon-common.js
+   (their board gets the class .splat-group--tag); every other team
+   uses the POLAROID style above. The splash works with both.
+   =========================================================== */
+.splat-group--tag .splat-card {
+  --card-bg: #1e1e1e;
+  border-radius: 6px;
+  padding: 10px 10px 12px;
+  gap: 0.6rem;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,0.08), 0 6px 14px rgba(0,0,0,0.28);
+}
+.splat-group--tag .splat-card:not(.splat-card--reserved)::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 6px;
+  border-radius: 6px 6px 0 0;
+  background: var(--chara);
+}
+.splat-group--tag .splat-card .splat-thumb {
+  border-radius: 4px;
+  margin-top: 4px;
+  box-shadow: none;
+}
+.splat-group--tag .splat-card-name {
+  font-size: 1.15rem;
+  padding: 0;
+  color: color-mix(in srgb, var(--chara) 70%, #fff);
+  text-shadow: 0 2px 0 rgba(0,0,0,0.6);
+}
+.splat-group--tag .splat-card:not(.splat-card--reserved) .splat-card-name::after { display: none; }
+.splat-group--tag .splat-card:hover .splat-card-name,
+.splat-group--tag .splat-card:focus-visible .splat-card-name,
+.splat-group--tag .splat-card.is-open .splat-card-name { color: #fff; }
+.splat-group--tag .splat-card:not(.splat-card--reserved)::after {
+  top: -7px;
+  width: 14px;
+  height: 14px;
+  margin-left: -7px;
+  border-radius: 50%;
+  transform: none;
+  opacity: 1;
+  background: radial-gradient(circle at 35% 35%, #fff 0 18%, #ddd 19% 45%, #999 46%);
+  box-shadow: 0 2px 3px rgba(0,0,0,0.5);
 }
 
 /* thumbnail — image if `thumb` is set, colored initial otherwise */
@@ -421,8 +550,11 @@ html.is-scroll-locked body {
 }
 .splat-card--reserved .splat-card-name {
   color: rgba(255,255,255,0.3);
+  font-family: "Nunito", sans-serif;
+  font-size: 0.9rem;
   font-style: italic;
   font-weight: 600;
+  text-shadow: none;
 }
 
 /* collab / npc corner ribbon — a diagonal tag across the card's
