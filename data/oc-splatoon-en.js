@@ -748,7 +748,7 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Freya",
             summary: [
                 "Mei's older sister. Her mother kept her out of a certain researcher's project by safely handing her over to the [[Octarian Army]] when she was born. She was able to grew up like any other Octoling soldier and never knew what had happened to her parents. At the Army Academy, she was a popular girl, and she worked as the school's PA announcer. She eventually left the underground and started a new life on the surface.",
-                "She is a bubbly, energetic girl. Even under the Army's strict rules, she never stopped smiling, and she always lifts the mood of the people around her. She's the type of girl who would playfully stick her tongue out when getting scolded by an instructor. She's simple and straightforward, and you can always tell how she's feeling. She is a girly girl, she always puts effort into her look, and she collects cute accessories, especially anything with bunnies.",
+                "She is a bubbly, energetic girl. Even under the Army's strict rules, she never stopped smiling, and she always lifts the mood of the people around her. She's the type of girl who would playfully stick her tongue out when getting scolded by an instructor. She's simple and straightforward, and you can always tell how she's feeling. She is a girly girl, she always puts effort into her look, and she collects cute accessories, especially anything with bunnies. Lately, she's been into photography, and she loves bringing her sister with her on photo outings.",
             ],
             notes: [
                 "This character is a collab OC that belongs to @奈奈.",
