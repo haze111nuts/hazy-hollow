@@ -151,8 +151,7 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Wade",
             summary: [
                 "The protagonist of the main story in Splatoon 3, who grew up in [[Splatsville]]. He's socially awkward and doesn't have any real talents, which made him a laughingstock among the local teens. He started avoiding splat battles and spent most of his time at home playing video games. One day, he came across [[Wade's Smallfry|a starving Smallfry]] and took it in, which started a chain of events related to the research of Alterna. This ultimately made him join the [[New Squidbeak Splatoon]] as the new Agent 3.",
-                "He's timid but kind-hearted. He may hesitate when he sees someone in trouble, but he always ends up helping in the end. He can be pretty lazy and whiny sometimes, especially when things don't go his way. The only thing he seems to be good at is video games, and he occasionally livestreams on his channel, even though it doesn't have many subscribers.",
-                "-- Wade's bio is currently WIP, more changes are on the way --"
+                "He's timid but kind-hearted. He may hesitate when he sees someone in trouble, but he always ends up helping in the end. He can be pretty lazy and whiny sometimes, especially when things don't go his way. The only thing he seems to be good at is video games, and he occasionally livestreams on his channel, even though it doesn't have many subscribers."
             ],
             notes: [
                 "He represents the ◀ button, and his name is derived from \"West\"."
@@ -413,8 +412,7 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Betty",
             summary: [
                 "First appeared in the main story of Splatoon 3. She is one of the founders and lead researchers of the [[Vector 8 Research Institute]]. Born and raised in the [[Octarian Army]], she has long specialized in the Army's energy technology, helping research, design and manage its energy-related facilities and devices. As the Army fell apart, she helped found V8 with her best friend, Dr. Lapis, and a few others. She now works in the Energy Source Development department. She has a habit of grabbing electric creatures with her bare hands, which often made her team on edge.",
-                "She is an easygoing, gentle and approachable woman with a warm, motherly aura. She never loses her composure. No matter how chaotic things get, she just smiles and says, \"My, my~\". Although she's very friendly, she also values order. Anyone who enters her department has to follow her rules, and anyone who breaks them will get a gentle but long earful. She loves sunflowers, and sunflower-themed items can be found all over her office and home.",
-                "-- Betty's bio is currently WIP, more details coming soon --"
+                "She is an easygoing, gentle and approachable woman with a warm, motherly aura. She never loses her composure. No matter how chaotic things get, she just smiles and says, \"My, my~\". Although she's very friendly, she also values order. Anyone who enters her department has to follow her rules, and anyone who breaks them will get a gentle but long earful. She loves sunflowers, and sunflower-themed items can be found all over her office and home."
             ],
             notes: [
                 "Her name comes from \"battery\", one of the Nintendo Switch's internal parts."
@@ -536,8 +534,7 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Susie",
             summary: [
                 "First appeared in the main story of Splatoon 3. She got caught up in a chain of events related to the research of Alterna along with Wade. Young as she is, Susie is a real go-getter, and her calendar is packed with outdoor activities and volunteer work every single week. As a star patrol leader in the Seagrove Scouts, she's very active and has no problem staying in the wild alone. She has also won the Squid Roll obstacle course championship more than once.",
-                "She is brave, cheerful and full of energy, and she's always eager to help others. She never backs down from a challenge and isn't afraid of people or animals much bigger than her. She loves any creature and is especially close with [[Wade's Smallfry|Wade's pet Smallfry]]. She cares a lot about protecting nature and wildlife, and she often shares nature facts with the people around her.",
-                "-- Susie's bio is currently WIP, more changes are on the way --"
+                "She is brave, cheerful and full of energy, and she's always eager to help others. She never backs down from a challenge and isn't afraid of people or animals much bigger than her. She loves any creature and is especially close with [[Wade's Smallfry|Wade's pet Smallfry]]. She cares a lot about protecting nature and wildlife, and she often shares nature facts with the people around her."
             ],
             notes: [
                 "She represents the ▼ button, and her name is derived from \"South\".",
@@ -560,7 +557,6 @@ const SPLAT_CHARA_DATA_EN = {
                 "First appeared in the main story of Splatoon 3. He is Susie's older brother, and he helped Susie and Wade when they got caught up in a chain of events related to the research of Alterna.",
                 "He's sharp and clear-headed, but also quite condescending. He's sarcastic with just about everyone. His manners and taste seem a little too polished for an ordinary guy.",
                 "He seems to work as a reporter at a TV station.",
-                "-- More will be added once his story is worked out. --",
             ],
             notes: [
                 "He represents the Capture button, which is why his name starts with Sc (for Screen Capture).",
@@ -574,8 +570,7 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Zoelle",
             summary: [
                 "First appeared in the main story of Splatoon 3. She grew up in [[Splatsville]] and is Susie's rival in the Seagrove Scouts, where she is an outstanding patrol leader just like Susie. She is passionate about archaeology and loves collecting all kinds of artifacts from the human era. Around the time of Splatoon 3, she was taken in by Betty, a researcher at the [[Vector 8 Research Institute]]. She was later recruited by V8 and began her internship in the Archaeology & Human Technology Restoration department.",
-                "She is calm, independent and quietly determined. She doesn't talk much and tends to work and study everything on her own. She has great focus, and she rarely complains, even when things are hard.",
-                "-- Zoelle's bio is currently WIP, more details coming soon --"
+                "She is calm, independent and quietly determined. She doesn't talk much and tends to work and study everything on her own. She has great focus, and she rarely complains, even when things are hard."
             ],
             notes: [
                 "Her nickname is Zoey.",
