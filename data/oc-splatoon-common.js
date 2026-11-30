@@ -80,6 +80,15 @@ const SPLAT_CHARA_COMMON_DATA = {
 //   hideInGrid: true      not shown as a section on the grid page — the
 //                group only exists to list members on its lore page
 //                (e.g. canon idol groups)
+// TEAM BOARD (the group's section on the grid page) — optional:
+//   art: "img/…/x.png"   the team photo. Without it, the photo is
+//                img/splatoon/team/<groupName_en>.png (lowercase,
+//                spaces → "-", e.g. team/royal-flush.png); a striped
+//                placeholder shows until that file exists.
+//                A 3:4 portrait fits the frame best.
+//   color: "#7c9473"     tints the board and the photo placeholder.
+//                Muted colors work best (the board uses a light mix
+//                of it). Without it the board is neutral grey.
 // Blank names ("") are reserved slots for characters not designed yet.
 // ===========================================================
 
@@ -87,6 +96,7 @@ const SPLAT_GROUP = {
         "BBB" : {
             groupName_en: "BBB",
             groupName_ch: "按鈕少年隊",
+            color: "#7c9473",
             members: [
                 "Blade","Axel","Yoni","Xiu","Edd"
             ],
@@ -95,6 +105,7 @@ const SPLAT_GROUP = {
         "RF" : { 
             groupName_en: "Royal Flush",
             groupName_ch: "皇家同花順",
+            color: "#6c6fa8",
             members: [
                 "Hannah","Lance","Minerva","Roy","Amy"
             ],
@@ -103,6 +114,7 @@ const SPLAT_GROUP = {
         "New Squidbeak Splatoon" : { 
             groupName_en: "New Squidbeak Splatoon",
             groupName_ch: "新噴嘴小隊",
+            color: "#9c8a5e",
             members: [
                 "Cuttlefish","Callie","Marie","Blade","Axel","Edd","Wade","Elise","Susie"
             ]
@@ -118,6 +130,7 @@ const SPLAT_GROUP = {
         "OCTA" : { 
             groupName_en: "OCTA",
             groupName_ch: "OCTA",
+            color: "#a4643c",
             members: [
                 "Dorothy","Moyer","","","Ada","Mei","Blade","Minerva","Edd","Freya","Pearl"
             ],
@@ -127,6 +140,7 @@ const SPLAT_GROUP = {
         "Vector 8 Research Institute" : { 
             groupName_en: "Vector 8 Research Institute",
             groupName_ch: "V8科研中心",
+            color: "#3f6659",
             members: [
                 "Viper","Tighe","Candice","Maxwell","Dr. Lapis","Betty","Ollie","Marina","Zoelle","Mei"
             ],
@@ -137,6 +151,7 @@ const SPLAT_GROUP = {
         "Seagrove Scouts" : { 
             groupName_en: "Seagrove Scouts",
             groupName_ch: "海林童子軍團",
+            color: "#588157",
             members: [
                 "Susie","Zoelle",""
             ]
@@ -144,6 +159,7 @@ const SPLAT_GROUP = {
         "Brine Springs Hotel & Casino" : {
             groupName_en: "Brine Springs Hotel & Casino",
             groupName_ch: "鹽水泉賭場酒店",
+            color: "#8a7156",
             members: [
                 "Father Chelon", "Leon", "Alan", ""
             ],
@@ -154,6 +170,7 @@ const SPLAT_GROUP = {
         "The Acolytes" : { 
             groupName_en: "The Acolytes",
             groupName_ch: "親信使者",
+            color: "#6c584c",
             members: [
                 "Angelica", "Lucian", "RJ", "Damian"
             ]            
@@ -161,6 +178,7 @@ const SPLAT_GROUP = {
         "Splatter Club" : { 
             groupName_en: "Splatter Club",
             groupName_ch: "飛濺俱樂部",
+            color: "#b08968",
             members: [
                 "", "Zarah", "Hannah", ""
             ]            
@@ -168,6 +186,7 @@ const SPLAT_GROUP = {
         "EX-Octarians" : { 
             groupName_en: "Ex-Octarians",
             groupName_ch: "前章魚軍團成員",
+            color: "#7a5a78",
             members: [
                 "Octavio","Marina","Viper","Minerva","Edd","Tighe","Candice","Maxwell","Dr. Lapis","Betty","Ollie","Dorothy","Ada","Lucian","Freya"
             ]

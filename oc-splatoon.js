@@ -54,6 +54,14 @@ function splatVariantSrc(name, id) {
   return `${SPLAT_IMG_DIR}${splatSlug(name)}_${id}${SPLAT_IMG_EXT}`;
 }
 
+// team art (the photo on each team board): the group's `art` field,
+// else img/splatoon/team/<groupName_en>.png   e.g. team/royal-flush.png
+// Until the file exists, a striped placeholder photo is shown.
+const SPLAT_TEAM_DIR = "img/splatoon/team/";
+function splatTeamArtSrc(group) {
+  return group.art || `${SPLAT_TEAM_DIR}${splatSlug(group.groupName_en)}${SPLAT_IMG_EXT}`;
+}
+
 // grid thumbnail: `thumb` field, else the first outfit, else <name>.png
 function splatThumbSrc(name, chara) {
   if (chara.thumb) return chara.thumb;
@@ -284,8 +292,12 @@ document.addEventListener("DOMContentLoaded", () => {
   function typeClass(chara) {
     return chara.type ? ` splat-card--${chara.type}` : "";
   }
-  function ribbonAttr(chara) {
-    return chara.type ? ` data-ribbon="${escapeHtml(siteText("ribbon." + chara.type))}"` : "";
+  // the card's collab / npc ribbon is its own element (clipped to the
+  // card's corner) so the tape on top of the card isn't cut off
+  function ribbonHtml(chara) {
+    return chara.type
+      ? `<span class="splat-card-ribbon" aria-hidden="true"><span>${escapeHtml(siteText("ribbon." + chara.type))}</span></span>`
+      : "";
   }
 
   function cardHtml(name) {
@@ -299,7 +311,8 @@ document.addEventListener("DOMContentLoaded", () => {
     }
     const chara = charaOf(name);
     return `
-      <button class="splat-card${typeClass(chara)}"${ribbonAttr(chara)} type="button" data-name="${escapeHtml(name)}" style="--chara:${chara.color}">
+      <button class="splat-card${typeClass(chara)}" type="button" data-name="${escapeHtml(name)}" style="--chara:${chara.color}">
+        ${ribbonHtml(chara)}
         ${thumbHtml(name)}
         <span class="splat-card-name">${escapeHtml(charaName(name))}</span>
       </button>
@@ -309,20 +322,47 @@ document.addEventListener("DOMContentLoaded", () => {
   // --i drives the staggered fade-in delay of each section (see CSS)
   let sectionIndex = 0;
 
+  // team photo on the board (left of the cards). The striped
+  // placeholder shows until the image file exists.
+  function teamPhotoHtml(group) {
+    return `
+      <figure class="splat-team-photo" aria-hidden="true">
+        <div class="splat-team-art">
+          <img src="${escapeHtml(splatTeamArtSrc(group))}" alt="" loading="lazy" onerror="this.remove()">
+        </div>
+      </figure>`;
+  }
+
+  // English site text, whatever language is showing
+  // (used for the big faded name in the background of each board)
+  function englishText(key) {
+    const en = typeof SITE_STRINGS !== "undefined" && SITE_STRINGS.en;
+    return (en && en[key]) || siteText(key);
+  }
+
+  // one team board.
   // loreKey (optional): makes the heading a button that opens that lore entry
-  function sectionHtml(title, names, loreKey) {
+  // group (optional): a SPLAT_GROUP entry — adds its team photo + board color
+  // waterText: the big faded name behind the cards — always English
+  function sectionHtml(title, names, loreKey, group, waterText) {
     if (!names.length) return "";
     const i = Math.min(sectionIndex++, 6);
     const heading = loreKey
       ? `<button type="button" class="splat-group-lore" data-lore="${escapeHtml(loreKey)}">${escapeHtml(title)}</button>`
       : escapeHtml(title);
+    // board color: the group's `color` field (data/oc-splatoon-common.js)
+    const tint = group && group.color ? `;--team:${escapeHtml(group.color)}` : "";
     return `
-      <section class="splat-group" style="--i:${i}">
+      <section class="splat-group" style="--i:${i}${tint}">
+        <div class="splat-group-water" aria-hidden="true"><span>${escapeHtml(waterText || title)}</span></div>
         <header class="splat-group-header">
           <h2 class="splat-group-name">${heading}</h2>
         </header>
-        <div class="splat-card-grid">
-          ${names.map(cardHtml).join("")}
+        <div class="splat-group-body${group ? " has-photo" : ""}">
+          ${group ? teamPhotoHtml(group) : ""}
+          <div class="splat-card-grid">
+            ${names.map(cardHtml).join("")}
+          </div>
         </div>
       </section>
     `;
@@ -332,16 +372,16 @@ document.addEventListener("DOMContentLoaded", () => {
     let html = gridGroups()
       .map((key) => {
         const group = SPLAT_GROUP[key];
-        return sectionHtml(groupName(group), membersOf(key), groupLoreKey(group));
+        return sectionHtml(groupName(group), membersOf(key), groupLoreKey(group), group, group.groupName_en);
       })
       .join("");
-    html += sectionHtml(siteText("group.unaffiliated"), unaffiliated());
+    html += sectionHtml(siteText("group.unaffiliated"), unaffiliated(), null, null, englishText("group.unaffiliated"));
     grid.innerHTML = html;
   }
 
   function renderAll() {
     const names = Object.keys(SPLAT_CHARA_COMMON_DATA);
-    grid.innerHTML = sectionHtml(siteText("group.all"), names);
+    grid.innerHTML = sectionHtml(siteText("group.all"), names, null, null, englishText("group.all"));
   }
 
   const VIEWS = { group: renderByGroup, all: renderAll };
