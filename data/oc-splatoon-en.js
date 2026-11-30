@@ -54,7 +54,7 @@ const SPLAT_CHARA_DATA_EN = {
             { Hannah: "His older sister. Since they lived apart for many years, he doesn't know her very well, and she seems to despise him for various reasons. He's never really known how to get along with her." },
             { Lance: "They met once when Lance came over to see Hannah, but didn't interact much. After seeing Lance play in matches, Blade came to really look up to him, and gets so nervous around him that he can't talk normally." },
             { Noir: "A boy he met while helping [[Octarians]] escape from underground. Seeing that Noir was very wary and had nowhere to go, Blade took him in and helped him adjust to life on the surface. They became good friends and are like family now, though Blade sometimes accidentally treats him like a pet." },
-            { "Captain Cuttlefish": "At first Blade thought he was a weird old geezer with strange behavior, but after a few years of agent work, he slowly realized the Captain had been helping him grow the whole time. He cares about him a lot and sees him as family." }
+            { Cuttlefish: "At first Blade thought he was a weird old geezer with strange behavior, but after a few years of agent work, he slowly realized the Captain had been helping him grow the whole time. He cares about him a lot and sees him as family." }
         ],
         variant: [
             { casual: "Casual" },
@@ -151,8 +151,7 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Wade",
             summary: [
                 "The protagonist of the main story in Splatoon 3, who grew up in [[Splatsville]]. He's socially awkward and doesn't have any real talents, which made him a laughingstock among the local teens. He started avoiding splat battles and spent most of his time at home playing video games. One day, he came across [[Wade's Smallfry|a starving Smallfry]] and took it in, which started a chain of events related to the research of Alterna. This ultimately made him join the [[New Squidbeak Splatoon]] as the new Agent 3.",
-                "He's timid but kind-hearted. He may hesitate when he sees someone in trouble, but he always ends up helping in the end. He can be pretty lazy and whiny sometimes, especially when things don't go his way. The only thing he seems to be good at is video games, and he occasionally livestreams on his channel, even though it doesn't have many subscribers.",
-                "-- Wade's bio is currently WIP, more changes are on the way --"
+                "He's timid but kind-hearted. He may hesitate when he sees someone in trouble, but he always ends up helping in the end. He can be pretty lazy and whiny sometimes, especially when things don't go his way. The only thing he seems to be good at is video games, and he occasionally livestreams on his channel, even though it doesn't have many subscribers."
             ],
             notes: [
                 "He represents the ◀ button, and his name is derived from \"West\"."
@@ -220,7 +219,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Minerva" : { 
             name: "Minerva",
             summary: [
-                "Edd's twin sister, and once an [[Elite Octoling Soldier]] in the [[Octarian Army]]. She was the top of her class and a classic model student, loyal to the Army and hoping to serve for life. When Hannah infiltrated the Army while briefly acting as Agent 3, she defeated Minerva and told her she was \"wasting talent in a shitty place\". Minerva did not take the loss well, and with her brother's influence, she finally decided to join the wave of [[Octarians]] leaving the Army after DJ Octavio was defeated. After moving to the surface, she tracked down Hannah for a rematch, and later joined [[Royal Flush|her team]].",
+                "Edd's twin sister, and once an [[Elite Octoling Soldier]] in the [[Octarian Army]]. She was the top of her class and a classic model student, loyal to the Army and hoping to serve for life. When Hannah infiltrated the Army while briefly acting as Agent 3, she defeated Minerva and told her she was \"wasting talent in a shitty place\". Minerva did not take the loss well, and with her brother's influence, she finally decided to join the wave of [[Octarians]] leaving the Army after Octavio was defeated. After moving to the surface, she tracked down Hannah for a rematch, and later joined [[Royal Flush|her team]]. A few years later, she went to the police academy, and she appears as a police officer later in the story.",
                 "She is a hardworking, disciplined and very by-the-book girl. She is not very outspoken and tends to keep complaints to herself. She thinks about life in the Army a lot, but the surface still amazes her, and every now and then her girly, starry-eyed side comes out, especially when she sees something cute or dashing. She has great focus, and once she gets in the zone on the battlefield, she's very hard to defeat.", 
                 "She is very fond of sparkling drinks."
             ],
@@ -310,7 +309,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Viper" : { 
             name: "Viper",
             summary: [
-                "A recurring enemy in the main stories of Splatoon 1 and 2. Born and raised in the [[Octarian Army]], he was a robotics prodigy who was already building his own drones when he was very young. He later became DJ Octavio's personal engineer and designed many weapons specifically for him. He was even given his own lab to develop his machinery. In the main stories, he kept showing up with his latest creations to get in the heroes' way. After the Army fell apart, he got to join [[Vector 8 Research Institute]] with a few other engineers and researchers in the Army, and he is now the lead developer of the Mechanical Engineering Department.",
+                "A recurring enemy in the main stories of Splatoon 1 and 2. Born and raised in the [[Octarian Army]], he was a robotics prodigy who was already building his own drones when he was very young. He later became Octavio's personal engineer and designed many weapons specifically for him. He was even given his own lab to develop his machinery. In the main stories, he kept showing up with his latest creations to get in the heroes' way. After the Army fell apart, he got to join [[Vector 8 Research Institute]] with a few other engineers and researchers in the Army, and he is now the lead developer of the Mechanical Engineering Department.",
                 "He is a cocky, arrogant octoling who is extremely proud of his robots and weapons, and he loves to brag about them. He likes to work alone and rarely leaves his personal lab. He almost never teams up with anyone, since he'd much rather spend his time with his robots. He's also incredibly stubborn and never knows when to quit. When his plans fail, he always comes back with more. He is convinced that there's no hero he can't beat and no bug he can't fix."
             ],
             notes: [
@@ -319,7 +318,7 @@ const SPLAT_CHARA_DATA_EN = {
                 "His personality was inspired by Jack Spicer from Xiaolin Showdown, Dr. Doofenshmirtz from Phineas and Ferb, and Dr. Eggman from the Sonic series."
             ],
             relationships: [
-                { "DJ Octavio": "His boss and his role model in both work and life. Viper has idolized him since he was a kid and follows his orders without a second thought. Ever since becoming his personal engineer, he's always trying to impress him." },
+                { Octavio: "His boss and his role model in both work and life. Viper has idolized him since he was a kid and follows his orders without a second thought. Ever since becoming his personal engineer, he's always trying to impress him." },
                 { Blade: "They met as enemies during the main story in Splatoon 1. Blade never seemed that strong, yet Viper could never beat him, feeling salty about this, he declared Blade his lifelong rival. After facing each other so many times, they've developed an odd kind of friendship, though Viper would never admit to it." },
                 { Axel: "They met as enemies during the main story in Splatoon 2. Both are stubborn and hate losing, so they argue nonstop whenever they run into each other. Viper thinks of him as a cheap knockoff of Agent 3." },
                 { Tighe: "They've known each other since their [[Octarian Army|Army]] days and now work in different departments at [[Vector 8 Research Institute|V8]], so they often end up in the same meetings. Maybe it's because they're both elite engineers, they get along surprisingly well." }
@@ -364,7 +363,7 @@ const SPLAT_CHARA_DATA_EN = {
             ],
             relationships: [
                 { Edd: "They were classmates back in the [[Octarian Army|Army]]. She thought what he was doing was amazing, so she followed him everywhere and called him 'senpai'. They lost contact after the events in the Deepsea Metro, and when they finally met again, she was shocked to find that he wanted nothing to do with her." },
-                { Viper: "She knows he was DJ Octavio's personal engineer and really admires him. She keeps trying to talk robots with him, but he always shuts her out. Though that doesn't stop her from trying. One of the things on her bucket list is developing a video game with him." },
+                { Viper: "She knows he was Octavio's personal engineer and really admires him. She keeps trying to talk robots with him, but he always shuts her out. Though that doesn't stop her from trying. One of the things on her bucket list is developing a video game with him." },
                 { Maxwell: "She had seen him around back in the [[Octarian Army|Army]], but they never really talked. They later became coworkers in different departments at [[Vector 8 Research Institute|V8]]. She thinks his work is really impressive and wants to be friends, so she's always coming up to him to chat and say hi. She calls him \"Maxie\"." },
                 { Tighe: "She had heard of him back in the [[Octarian Army|Army]], but they didn't actually meet until she started working at [[Vector 8 Research Institute|V8]]. They became friends after her department was set up, and she often joins in on his hangouts with Maxwell. She thinks Tighe is the MVP of V8." }
             ],
@@ -413,8 +412,7 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Betty",
             summary: [
                 "First appeared in the main story of Splatoon 3. She is one of the founders and lead researchers of the [[Vector 8 Research Institute]]. Born and raised in the [[Octarian Army]], she has long specialized in the Army's energy technology, helping research, design and manage its energy-related facilities and devices. As the Army fell apart, she helped found V8 with her best friend, Dr. Lapis, and a few others. She now works in the Energy Source Development department. She has a habit of grabbing electric creatures with her bare hands, which often made her team on edge.",
-                "She is an easygoing, gentle and approachable woman with a warm, motherly aura. She never loses her composure. No matter how chaotic things get, she just smiles and says, \"My, my~\". Although she's very friendly, she also values order. Anyone who enters her department has to follow her rules, and anyone who breaks them will get a gentle but long earful. She loves sunflowers, and sunflower-themed items can be found all over her office and home.",
-                "-- Betty's bio is currently WIP, more details coming soon --"
+                "She is an easygoing, gentle and approachable woman with a warm, motherly aura. She never loses her composure. No matter how chaotic things get, she just smiles and says, \"My, my~\". Although she's very friendly, she also values order. Anyone who enters her department has to follow her rules, and anyone who breaks them will get a gentle but long earful. She loves sunflowers, and sunflower-themed items can be found all over her office and home."
             ],
             notes: [
                 "Her name comes from \"battery\", one of the Nintendo Switch's internal parts."
@@ -444,13 +442,14 @@ const SPLAT_CHARA_DATA_EN = {
         "Angelica" : { 
             name: "Angelica",
             summary: [
-                "One of the Godfather's Acolytes and his most trusted subordinates. She was born into a religious community in the deep sea district, where she was said to be able to speak with God and was treated as a chosen child. After a horrific incident at the town's church school, the Godfather took her in, raised her and trained her for years. Feeling that her fate had been rewritten for the better, she takes her new life and duties very seriously. The Godfather eventually appointed her as a leader, and she now leads a small team that oversees his operations in [[Inkadia]].",
+                "One of the Godfather's Acolytes and his most trusted subordinates. She was born into a religious community in the deep sea district, where she was said to be able to speak with the Gods and was treated as the Chosen Child. After a horrific incident at the town's church school, the Godfather took her in, raised her and trained her for years. Feeling that her fate had been rewritten for the better, she takes her new life and duties very seriously. The Godfather eventually appointed her as a leader, and she now leads a small team that oversees his operations in [[Inkadia]].",
                 "Her signature weapon is an antique syringe, but she also uses needles, blades and even ancient torture devices. Her knowledge of chemistry makes her an expert with poisons and drugs, and the Godfather relies on her whenever a job involves them. She often carries out missions with poisoned ink and solvents.",
                 "She comes across as a gloomy and mysterious lady. She rarely shows any expression other than a frown, but she always carries herself with elegance and good manners. She is very intelligent and quick to read a situation, which makes her a reliable leader for her subordinates. She plans every mission carefully and takes great pride in her work. Going undercover is one of her specialties. She has created several identities along with their backstories and outfits."
             ],
             notes: [
                 "She represents the volume down button. The A in her name can be flipped upside down to become a V (for volume) and a '-'.",
                 "Her nickname is Angel.",
+                "She has a noticeable Australian accent.",
                 "She's the same age as Lance."
             ],
             relationships: [
@@ -473,9 +472,9 @@ const SPLAT_CHARA_DATA_EN = {
                 "He comes across as a polite, well-mannered gentleman who is always dressed in a sharp suit. He makes every job look effortless. He keeps a fairly straight face, but anyone who spends some time with him will notice his playful, curious side. He enjoys teasing his coworkers, and his boss, Angel, is his favorite target.",
             ],
             notes: [
-                "He represents the Game Chat button on the Nintendo Switch 2, which fits his skill with communications,  with a C in his name",
+                "He represents the Game Chat button on the Nintendo Switch 2. The C in his name also fits his skill with communications.",
                 "He was called \"Phone Guy\" during early design stage because he was on the phone with the Godfather in every scene he appeared in.",
-                "Conceptually, he is British, with a Scottish accent.",
+                "He speaks with a refined, polished English accent.",
             ],
             relationships: [
                 { Angelica: "They met on a job where they were working against each other. They nearly killed each other before the Godfather called it off. Later, the two were put on the same team, with her as his boss. He never stops teasing her, but he faithfully follows every order she gives." },
@@ -497,6 +496,7 @@ const SPLAT_CHARA_DATA_EN = {
             notes: [
                 "He represents the R button, which is why his name starts with R.",
                 "He's two years younger than Angel.",
+                "He has a slight Australian accent.",
                 "The white patches on his skin are caused by vitiligo."
             ],
             relationships: [
@@ -512,7 +512,7 @@ const SPLAT_CHARA_DATA_EN = {
         "Damian" : { 
             name: "Damian",
             summary: [
-                "His life was turned upside down by an incident involving his family. With nowhere else to go, he took the help offered by the Godfather and officially became one of his Acolytes. He has been trying to get to the bottom of the case ever since. He cut ties with his old friends and now lives in an RV, he's also got a black motorcycle.",
+                "His life was turned upside down by an incident involving his family. With nowhere else to go, he took the help offered by the Godfather and officially became one of his Acolytes. He has been trying to get to the bottom of the incident ever since. He cut ties with his old friends and now lives in an RV, and he's also got a black motorcycle.",
                 "He comes across as an edgy, stubborn loner. He's almost always glaring, looks annoyed at everything, and rarely thinks about anything other than the investigation.",
             ],
             notes: [
@@ -534,8 +534,7 @@ const SPLAT_CHARA_DATA_EN = {
             name: "Susie",
             summary: [
                 "First appeared in the main story of Splatoon 3. She got caught up in a chain of events related to the research of Alterna along with Wade. Young as she is, Susie is a real go-getter, and her calendar is packed with outdoor activities and volunteer work every single week. As a star patrol leader in the Seagrove Scouts, she's very active and has no problem staying in the wild alone. She has also won the Squid Roll obstacle course championship more than once.",
-                "She is brave, cheerful and full of energy, and she's always eager to help others. She never backs down from a challenge and isn't afraid of people or animals much bigger than her. She loves any creature and is especially close with [[Wade's Smallfry|Wade's pet Smallfry]]. She cares a lot about protecting nature and wildlife, and she often shares nature facts with the people around her.",
-                "-- Susie's bio is currently WIP, more changes are on the way --"
+                "She is brave, cheerful and full of energy, and she's always eager to help others. She never backs down from a challenge and isn't afraid of people or animals much bigger than her. She loves any creature and is especially close with [[Wade's Smallfry|Wade's pet Smallfry]]. She cares a lot about protecting nature and wildlife, and she often shares nature facts with the people around her."
             ],
             notes: [
                 "She represents the ▼ button, and her name is derived from \"South\".",
@@ -555,29 +554,27 @@ const SPLAT_CHARA_DATA_EN = {
         "Scott" : { 
             name: "Scott",
             summary: [
-                "三代主線中登場，蘇西的哥哥，協助了蘇西和偉德參與的古代調查事件。",
-                "是個頭腦清晰、思考縝密的人。對人態度輕蔑，言行舉止總是有種在嫌棄別人或嘲笑別人的味道，經常話中有話。偶爾可以從他身上察覺到一點貴族的氣質。",
-                "似乎在一家電視台做著記者的工作。",
-                "——三代設定還沒安排完，以上待補——"
+                "First appeared in the main story of Splatoon 3. He is Susie's older brother, and he helped Susie and Wade when they got caught up in a chain of events related to the research of Alterna.",
+                "He's sharp and clear-headed, but also quite condescending. He's sarcastic with just about everyone. His manners and taste seem a little too polished for an ordinary guy.",
+                "He seems to work as a reporter at a TV station.",
             ],
             notes: [
-                "他代表的按鈕是截圖鍵，因此以Sc作為名字開頭（對應Sreen Capture）"
+                "He represents the Capture button, which is why his name starts with Sc (for Screen Capture).",
             ],
             relationships: [
-                {Susie: "親妹妹，雖然不常對她直接表達關心，但互動中透露出一種寵愛，會放任她到處跑也會默默守護。平時也少不了酸她幾句。" },                
-                {Wade: "在調查事件中認識，平時幾乎都在挖苦對方，但在對方需要幫忙時還是會出手相助。知道對方家庭的秘密，一直在默默觀察他。"}
-            ]            
+                { Susie: "His little sister. He can seem strict and is often snarky with her, but he actually cares about her a lot. He lets her go off on her adventures while quietly keeping an eye on her." },
+                { Wade: "They met during the investigation on Alterna. He spends most of his time making sarcastic remarks at Wade, but he still steps in whenever Wade needs help. He knows a secret about Wade's family and has been quietly keeping an eye on him." },
+            ],   
         },        
         "Zoelle" : { 
             name: "Zoelle",
             summary: [
                 "First appeared in the main story of Splatoon 3. She grew up in [[Splatsville]] and is Susie's rival in the Seagrove Scouts, where she is an outstanding patrol leader just like Susie. She is passionate about archaeology and loves collecting all kinds of artifacts from the human era. Around the time of Splatoon 3, she was taken in by Betty, a researcher at the [[Vector 8 Research Institute]]. She was later recruited by V8 and began her internship in the Archaeology & Human Technology Restoration department.",
-                "She is calm, independent and quietly determined. She doesn't talk much and tends to work and study everything on her own. She has great focus, and she rarely complains, even when things are hard.",
-                "-- Zoelle's bio is currently WIP, more details coming soon --"
+                "She is calm, independent and quietly determined. She doesn't talk much and tends to work and study everything on her own. She has great focus, and she rarely complains, even when things are hard."
             ],
             notes: [
                 "Her nickname is Zoey.",
-                "She represents the ZL button, which is why her name contains those two letters."
+                "She represents the ZL button, which is why her name contains these two letters."
             ],
             relationships: [
                 { Susie: "They met in the Seagrove Scouts. She thinks Susie is really capable, and the two are always trying to outdo each other in scout activities." },
@@ -593,65 +590,68 @@ const SPLAT_CHARA_DATA_EN = {
         "Zarah" : { 
             name: "Zarah",
             summary: [
-                "佐伊的姐姐，在[[蠻殼鎮]]長大。因為母親生活方式很糟糕，加上家裡很窮，從小就經常被晾在一邊。對生活一直很不滿意，獲得自由後經常用招搖撞騙的方式獲取錢財，擅長編織謊言，詐騙技術高超。她後來替教父先生工作。",
-                "個性叛逆，自私利己，有點厭世，覺得自己都管不好自己了實在懶得管別人。是個想幹嘛就幹嘛而且一點都不後悔的人。會用光鮮亮麗的物質生活彌補心理的空缺。",
-                "——相關的設定還沒有安排完，以上待補——"
+                "Zoelle's older sister. She grew up in [[Splatsville]] with a mother who lived an irresponsible life, and since the family was also poor, she was often left on her own as a kid. She's never been happy with how her life turned out. Once she was old enough to live on her own, she started making money by conning people, and she's very good at it. She later went to work for the Godfather.",
+                "She comes across as a rebellious, self-centered young woman who's a little jaded. Since she can hardly take care of herself, she doesn't see why she should bother with anyone else. She does whatever she feels like and doesn't regret a thing. She makes up for the emptiness inside with expensive things and a glamorous lifestyle.",
+                " -- More will be added here once her story is worked out. --",
             ],
-            notes:[
-                "她代表的按鈕是ZR鍵，所以名字中含有這兩個字母"
+            notes: [
+                "She represents the ZR button, which is why her name contains these two letters.",
             ],
             relationships: [
-                {"Father Chelon": "上司，給了自己工作。"},
-                {Zoelle: "年紀相差很多的妹妹，有想好好照顧她的念頭，可惜對方看起來並不領情。"}
-            ]            
+                { "Father Chelon": "Her boss. He's the one who gave her a job." },
+                { Zoelle: "Her much younger sister. Zarah wants to take good care of her, but Zoelle doesn't seem to appreciate it." },
+            ],
         },
         "Paul" : { 
             name: "Paul",
             summary: [
-                "在一代主線時間點登場。是高領市一家當鋪的老闆。一次負責給電動遊樂場提供獎品，結果獎品出現問題而向小布尋求幫助。在事情解決後為了感謝對方而經常邀請對方來店裡，特地在當鋪中整理出一個角落給BBB開聚會或作戰會議。",
-                "是個友善又風趣的商人大叔，喜歡分享知識、偶爾還會出一些謎題跟知識小問題給店裡的年輕人猜，還是那種經常講老爸笑話的人，偶爾會遭附近的年輕人批評說「很尬」，即使如此還是一直努力在學習年輕人之間流行的事物。很支持大家多玩射擊運動（這樣他的二手武器才有賣頭！）。算是個豪邁的人，但他有時也會露出小氣鬼的一面。"
+                "First appeared in the main story of Splatoon 1. He owns a pawnshop in [[Inkopolis|Inkopolis City]]. He supplied some of the prizes for an event at [[Bar‘N’Arcades]], It was Blade who helped him when the event went wrong. After everything was sorted out, Paul took a liking to Yoni and Blade and he let them hang out at the shop whenever they wanted. Later, he also let [[BBB]] use a corner of the shop for their meetings.",
+                "He is a friendly, funny businessman who loves sharing what he knows, and he loves throwing riddles and trivia questions at the kids around the shop. He's also a big fan of dad jokes, which the local kids find cringe, but he still tries hard to keep up with what's popular among them. He's all for people playing more splat battles (after all, that's how his used weapons sell!). He's loud and easygoing, but every now and then, his stingy side slips out.",
             ],
-            notes: [
-                "他代表的按鈕是電源鍵，名字來自Power（電源）"
-            ],
+            // notes: [
+            //     "He represents the power button, and his name is derived from \"Power\".",
+            // ],
             relationships: [
-                {Yoni: "在電子遊樂場事件相識。可能因為都是見錢眼開的類型而很合得來，每次對方來店裡時都會拿出一堆當鋪裡的寶物向他炫耀。"},
-                {Roy: "當鋪的打工少年，對他很是照顧，看他很喜歡古董武器所以經常傳授他一些古董機械知識跟鑑定技巧。"},
-                {Leon: "對方來店裡當東西的時候認識，不知道是不是因為都很勢力眼所以兩人熟的很快，每次對話都在瘋狂挖苦對方互相打嘴炮。"}
-            ]                         
+                { Yoni: "They met during the incident at [[Bar‘N’Arcades]]. They seem to get along great because they're both money-hungry. Paul loves showing him all kinds of cool and unusual stuff that comes through the shop." },
+                { Blade: "A kid that helped him out at [[Bar‘N’Arcades]]. Paul treats him as one of his favorite regulars." },                
+                { Roy: "The part-timer at his shop. Paul looks out for him a lot, and since Roy loves antique weapons, Paul often teaches him about antique mechanics and how to appraise them." },                
+                { Leon: "They met when Leon came to the shop to pawn something and the two hit it off right away. They seem to be roasting each other constantly." },
+            ],                     
         },
         "Leon" : { 
             name: "Leon",
             summary: [
-                "某家賭場的人員，精通多種賭桌遊戲還很會應付客人所以是個萬用員工，除了擔任荷官以外有時在賭場的休閒酒吧兼職。非常喜歡打撞球，可以經常看到他在酒吧附設的撞球台一邊聊天一邊陪客人打。",
-                "個性輕浮，總是一副無憂無慮﹑老神在在的樣子。很會和人攀談、搭訕跟拍馬屁，總是可以很輕易的把客人的情報問到手。因為個性很有魅力，是賭場裡的萬人迷。",
-                "有吸煙的習慣，似乎一直改不掉。"
+                "An all-round employee at the Brine Springs Hotel & Casino. He mainly works as a dealer, but since he knows his way around most table games and is great with guests, he also covers shifts at the casino's lounge bar now and then. He's a big fan of pool, and he's often seen at the bar's pool table, playing a few rounds with guests while chatting them up.",
+                "He's laid-back and always looks like he doesn't have a care in the world. He's a smooth talker who likes to flirt his way through a conversation, and he always manages to get guests to tell him what he wants to know. His charm has made him the casino's heartthrob.",
+                "He has a smoking habit and has a hard time quitting."
             ],
             notes: [
-                "設定上有加入英國人的概念，而且有蘇格蘭口音，但不確定要怎麼合理解釋所以先當作隱藏設定"
+                "He has a Scottish accent, which he tones down when talking to guests.",
             ],
             relationships: [
-                {Paul: "去當鋪當東西的時候認識，不知道是不是因為都很愛錢所以兩人熟的很快，每次對話都在瘋狂挖苦對方互相打嘴炮。"},
-                {Angelica: "因工作需要，偶爾得在賭場與她會面。可以看穿她的心思，一直在想辦法讓她放鬆或讓她開心點。對待她特別用心，會稱呼她為「大小姐」「我的小姐」或「我的女神」"},
-                {Dorothy: "在[[章魚軍團]]學院時期被對方照料過，一次偶然被對方認出來，後來一直保持聯絡，兩人似乎很和的來。某種程度上是啟發自己的人。"}
-            ],            
+                { Paul: "They met when Leon went to Paul's shop to pawn something, and the two hit it off right away. They seem to be roasting each other constantly." },
+            ],
         },        
         "Alan" : { 
             name: "Alan",
             summary: [
-                "某家賭場的人員。"
+                "A staff member at the Brine Springs Hotel & Casino. His work mostly involves planning special events, looking after VIP guests and handling security, and he has also hosted a few auctions. He doesn't seem to be around very often, but whenever the hotel holds a special banquet, he's usually there directing and coordinating everything.",
+                "He comes across as a serious young man who always keeps things professional, and he shows no interest in parties, small talk or having fun. When it comes to security, he never cuts corners, and he always makes sure all the rules are followed. He's also deeply chivalrous, like a true knight.",
             ],
             notes: [
-                "他代表的按鈕是音量-鍵，將名字的A顛倒可拆成V（對應volume）跟-",
+                "He has a slight Australian accent.",
             ],
             relationships: [
-                {Leon: "同事，成天罵。"}
-            ],            
+                { "Father Chelon": "Alan seems to know that he's the important figure behind the hotel and respects him deeply." },
+                { Leon: "A coworker at the casino. Alan doesn't want to waste his breath on him, but he can't help chewing him out all the time." },
+                { Lance: "They know each other from the hotel's major events, where the [[Inkopolis|Inkopolis City]] police are sometimes called in to help with security. For some reason, Alan gets unusually nervous whenever their eyes meet." },
+                { Minerva: "They know each other from the hotel's major events, where the [[Inkopolis|Inkopolis City]] police are sometimes called in to help with security. She keeps giving him starry-eyed looks, which he finds a bit troublesome." }
+            ],          
         },
         "Dorothy" : { 
             name: "Dorothy",
             summary: [
-                "One of the founders of [[OCTA]]. Born and raised in the [[Octarian Army]], she became an Octoling soldier, but after refusing to follow a certain order from the Army, she was exiled to the outer settlements. There, she took in a young Octarian boy who had been caught up in a local gang fight, and she befriended many other villagers who were unhappy with the Army. They quietly helped each other out while waiting for a chance to escape the Army's harsh society. After General Octavio was defeated by Agent 3, she took advantage of the chaos and left [[Octo Valley]] with her friends. They set up camp on [[Mount Nantai]] and officially founded OCTA, opening up a path to the surface for other Octarians who wanted to leave the Army. Since then, she has dedicated herself to leading and running OCTA. She turned an abandoned Army camp on Mount Nantai into a lodge that serves as OCTA's headquarters, and she has been based there ever since.",
+                "One of the founders of [[OCTA]]. Born and raised in the [[Octarian Army]], she became an Octoling soldier, but after refusing to follow a certain order from the Army, she was exiled to the outer settlements. There, she took in a young Octarian boy who had escaped a gang conflict, and she befriended many other villagers who were unhappy with the Army. They quietly helped each other out while waiting for a chance to escape the Army's harsh society. After Octavio was defeated by Agent 3, she took advantage of the chaos and left [[Octo Valley]] with her friends. They set up camp on [[Mount Nantai]] and officially founded OCTA, opening up a path to the surface for other Octarians who wanted to leave the Army. Since then, she has dedicated herself to leading and running OCTA. She turned an abandoned Army camp on Mount Nantai into a lodge that serves as OCTA's headquarters, and she has been based there ever since.",
                 "She is bold, brave and big-hearted, as well as hardworking and optimistic. She knows how to turn grief and anger into motivation, and once she's set on something, she won't back down. She's always the first to stand up for someone who's been treated unfairly, and she never stops encouraging and helping the people around her. She looks out for all the young Octarians who have escaped the Army, keeping an especially close eye on a few of them."
             ],
             notes: [
@@ -695,63 +695,63 @@ const SPLAT_CHARA_DATA_EN = {
         "Father Chelon" : { 
             name: "Father Chelon",
             summary: [
-                "安潔、路西恩、RJ的最高級上司，也是給他們分配任務跟下指令的人。他的權力跟影響似乎早在章魚軍團開始活動前就已經滲透到各處。",
-                "真實身分不明，總是透過一個海龜雕像外觀的對講機系統給他的手下們傳達訊息。"
+                "The man behind the Acolytes and the Splatter Club, known to some as the Godfather. He is the one who gives them their jobs and orders. His influence seems to have spread everywhere even before the [[Octarian Army]] made its first move.",
+                "No one knows who he really is. He always passes messages to his people through a turtle statue with a built-in intercom.",
             ]
         },
         "Noir" : { 
             name: "Noir",
             summary: [
-                "出生於地下章魚社會，被迫替那裡的幫派工作，在一次衝突中逃出後碰巧遇見了在幫忙處理章魚事務的小布，在對方的幫助之下第一次離開地下，得到了在陸上世界生活的機會。沒地方去的他住進小布的家，一邊探索一邊適應新的社會。",
-                "是個性格單純、毫無心機的少年，總是憑直覺或本能行動，也因為這樣在戰鬥與運動反應力上有強烈的天賦，在戰場上可以毫不猶豫的做出判斷，是個極為優秀的前鋒戰力。因為成長環境的緣故，他的行為舉止有點像野生動物，還特別喜歡用章魚的姿態行動。社會化程度有些不足，不太理解社會慣常的人際互動模式，陸上語也有點差強人意所以經常出現溝通困難的狀況，但是他的感情很豐沛，對陸上的世界充滿了好奇心。"
+                "An Octarian boy who was forced to work for a gang. After getting away, he ran into Blade, who was helping [[Octarians]] escape from underground at the time, and with his help, he made it to the surface for the first time. With nowhere else to go, he moved in with Blade, and he's still learning how life on the surface works.",
+                "He's a simple, honest boy with no hidden agenda, and he tends to act on instinct. That gives him amazing reflexes in battle and sports, and he never hesitates on the battlefield, which makes him an excellent frontline player. Because of how he grew up, he behaves a lot like a stray cat, and he especially likes moving around in his octopus form. He isn't used to how people normally interact, and he can't speak the Inkling language very well yet, so he often has trouble getting his point across.Still, he's very open with his feelings and curious about everything on the surface."
             ],
             notes: [
-                "這個角色為合作角色，屬於友人@PAI"
+                "This character is a collab OC that belongs to @PAI.",
             ],
             relationships: [
-                {Blade: "朋友"}
-            ]   
+                { Blade: "His friend and roommate." },
+            ],
         },        
         "Moyer" : { 
             name: "Moyer",
             summary: [
-                "多蘿希的養子。在地下章魚社會的幫派爭鬥中出生，從一場衝突中倖存的他遇到了剛被章魚軍團放逐到農村的多蘿希，後被對方收養並帶大，母子也在這段期間結識許多想出走的居民，最後他成功和這個團體一起脫離地下，到陸上展開新生活。他是見證OCTA建成的小孩子之一，也被一些元老成員認為是這個自助組織的幸運符。"
+                "Dorothy's adopted son. He was born into an Octarian gang while it was being torn apart by a power struggle between its leaders. Caught in the middle of the conflict, he somehow made it out alive, and he was later found in the outer settlements by Dorothy, who had been exiled there. She took him in and raised him. Over the years, the two got to know many villagers who also wanted to leave, and he eventually made it to the surface with them to start a new life. He was one of the kids who were there when [[OCTA]] was founded, and some of its longtime members see him as the group's lucky charm.",
             ],
             notes: [
-                "這個角色為合作角色，屬於友人@PAI"
+                "This character is a collab OC that belongs to @PAI.",
             ],
             relationships: [
-                {Dorothy: "養母"}
-            ]             
+                { Dorothy: "His adoptive mom." },
+            ]
         },
         "Mei" : { 
             name: "Mei",
             summary:[
-                "愛妲的養女，小名是小莓。在某名研究員秘密主導的基因遺傳實驗中誕生，後來在一場實驗室意外中被愛妲給撿到，之後在愛妲的藏匿之下她們一起到了地下章魚社會的平民農村區域避風頭，在那邊受到了秘密脫逃團體的幫助和扶養，之後在同夥的協助下終於成功到了陸上展開新生活。她是見證OCTA建成的小孩子之一。後來她進入了V8科研中心作實習生，還被瑠璃博士安排成助手。",
-                "個性內向容易害羞，是個乖巧也很溫馴的女孩子。同時好奇心很重，對學習特別有天分也很上進。她有驚人的圖像記憶力，能記住所有看過的人事物。"
+                "Ada's adopted daughter. She was born from a genetic experiment secretly run by a researcher, and Ada found her in the aftermath of a lab accident. Ada kept her hidden from the Army and managed to get her to the outer settlements, where a secret group planning to escape helped raise her. With their help, the two eventually made it to the surface. She was one of the kids who were there when [[OCTA]] was founded. After finishing school, she became an intern at the [[Vector 8 Research Institute]], where Dr. Lapis took her on as her assistant.",
+                "She's a shy girl who gets nervous easily and doesn't talk much, but she's always polite and well-behaved. She's also very curious and a quick learner, and she takes her studies seriously. On top of that, she has an incredible photographic memory and can remember everything she's ever seen.",
             ],
             notes: [
-                "這個角色為合作角色，屬於友人@奈奈"
+                "This character is a collab OC that belongs to @奈奈.",
             ],
             relationships: [
-                {Ada: "養母，被撫養長大並帶到陸地上。起初因爲不太熟悉所以有些距離感，但是在長時間的相處之後發現愛妲是真的關心自己。之後也敞開心胸叫她媽媽。"},
-                {Freya: "在陸地上生活一段時間後才相認的姐姐。經常被她拉出門外逛街玩耍，是藍莓的第一個好朋友。 "},
-                {"Dr. Lapis":"在[[V8科研中心]]實習的上司。雖然會偶爾對自己惡作劇稍微有點困擾，但是從她身上確實學到了許多知識。還是會希望她不要把太多雜務交給自己做（？）"}
-            ] 
+                { Ada: "Her adoptive mother. Mei felt a little distant from her at first, but over time she realized how much Ada truly loves about her, and she eventually opened up and started calling her Mom." },
+                { Freya: "Her older sister, whom she only met after living on the surface for a while. Freya is always getting her out of the house to go shopping and have fun, and she's Mei's first real friend." },
+                { "Dr. Lapis": "Her boss at [[Vector 8 Research Institute|V8]]. Her occasional pranks can be a bit much for Mei, but Mei really has learned a lot from her. She sometime wishes Dr. Lapis wouldn't pile so many chores on her." },
+            ],
         },
         "Freya" : { 
             name: "Freya",
             summary: [
-                "小莓的姐姐。她剛被生下來時，她的生母為了不讓她捲入某名研究員的研究計畫而向軍團隱瞞了父方的身分，她後來就像其他章魚女兵一樣從小接受軍團的教育與訓練長大，對雙親的發展毫不知情。她在軍團學院中很受歡迎，很多同期的人都認為她是校花。在軍團學院時期擔任過廣播員。她在軍團逐漸瓦解的那段時間成功離開地下，於陸上展開新生活。",
-                "是個開朗又充滿元氣的女孩。即使身處於紀律嚴苛的軍團，她臉上的笑容也從沒少過，總能為身邊的人帶來活力。是那種被教官唸過後會俏皮的吐舌頭而讓大家印象深刻的女生。個性單純率直，是把情緒都寫在臉上的類型。充滿少女心、愛漂亮，也喜歡收集可愛的飾品，尤其是兔子相關的周邊。最近似乎對攝影拍照也有點興趣，會拉著妹妹一起出去遊玩拍照。"
+                "Mei's older sister. Her mother kept her out of a certain researcher's project by safely handing her over to the [[Octarian Army]] when she was born. She was able to grew up like any other Octoling soldier and never knew what had happened to her parents. At the Army Academy, she was a popular girl, and she worked as the school's PA announcer. She eventually left the underground and started a new life on the surface.",
+                "She is a bubbly, energetic girl. Even under the Army's strict rules, she never stopped smiling, and she always lifts the mood of the people around her. She's the type of girl who would playfully stick her tongue out when getting scolded by an instructor. She's simple and straightforward, and you can always tell how she's feeling. She is a girly girl, she always puts effort into her look, and she collects cute accessories, especially anything with bunnies. Lately, she's been into photography, and she loves bringing her sister with her on photo outings.",
             ],
             notes: [
-                "這個角色為合作角色，屬於友人@奈奈"
+                "This character is a collab OC that belongs to @奈奈.",
             ],
-            relationships:[
-                {Mei: "抵達陸上後才相認的妹妹。雖然沒有一起成長，但很快就接受了這個家人，兩人相處很融洽，每次看到對方宅在家裡看書都會想拉著她出門玩。"},
-                {Ada: "抵達陸上後相見的養母，一直很疑惑為何她看自己的眼神總是複雜。很感謝她願意撫養自己跟妹妹，常常覺得她的臉色太陰沉所以會策劃各種奇奇怪怪的點子讓她打起精神。"},
-            ]
+            relationships: [
+                { Mei: "Her younger sister, whom she only found out about after arriving at the surface. Even though they didn't grow up together, Freya quickly accepted her as family, and the two get along really well. Whenever she sees Mei holed up at home reading, she tries to get her out of the house." },
+                { Ada: "Her adoptive mother, who tracked her down on the surface. Freya has always wondered why Ada looks at her the way she does. She's grateful to Ada for raising her and Mei, and since Ada always looks so gloomy, Freya keeps coming up with all sorts of wacky and cute ideas to cheer her up." },
+            ],
         },
         "Callie" : { 
             name: "Callie",
@@ -765,23 +765,26 @@ const SPLAT_CHARA_DATA_EN = {
                 "A member of the [[Squid Sisters]], the popular idol duo from [[Inkopolis|Inkopolis City]], and Agent 2 of the [[New Squidbeak Splatoon]]. In the main story of Splatoon 1, she was one of the agents who helped Blade on his missions as Agent 3. Around the time of Splatoon 2, she put her idol career on hold to search for the missing Callie, and recruited Axel as Agent 4 to investigate in [[Octo Canyon]]. Once things were resolved, she resumed her idol career and continued her agent work with the New Squidbeak Splatoon."
             ]
         },
-        "Captain Cuttlefish" : { 
-            name: "Captain Cuttlefish",
+        "Cuttlefish" : { 
+            name: "Cuttlefish",
             summary: [
                 "The captain of the [[New Squidbeak Splatoon]]. As a veteran of the Great Turf War, he has been keeping a close eye on what the [[Octarian Army]] is up to. As soon as he caught wind of their new scheme, he formed the New Squidbeak Splatoon with his [[Squid Sisters|two granddaughters]], hoping to stop the [[Octarians]] before they could cause any trouble. He comes across as a twitchy, rather suspicious old man, and it seems that most people don't take him seriously, his granddaughters included.",
-                "Around the time of Splatoon 1, he saw potential in Blade and decided to train him as Agent 3. Later, he got trapped in the Deepsea Metro along with Edd, but they managed to escape with the others in the end. Around the time of Splatoon 3, he retired and handed his role as captain over to Blade, but he is still closely involved with the New Squidbeak Splatoon."
+                "Around the time of Splatoon 1, he saw potential in Blade and decided to train him as Agent 3. Later, he got trapped in the Deepsea Metro along with Edd, but they managed to escape with the others in the end. Around the time of Splatoon 3, he retired and handed his role as captain over to Blade, but he is still closely involved with the New Squidbeak Splatoon.",
+                "His full name is Craig Cuttlefish."
             ]
         },
-        "DJ Octavio" : { 
-            name: "DJ Octavio",
+        "Octavio" : { 
+            name: "Octavio",
             summary: [
-                "章魚軍團的領導人，自從多年前章魚戰敗後就一直計畫著入侵陸上，因此三番兩次計畫擄走電池鯰魚用來當兵器能源。看起來是個嚴苛又兇狠的軍人老頭，實際上他非常在乎自己的人民。"
+                "The leader of the [[Octarian Army]]. Ever since the Octarians lost the Great Turf War many years ago, he has been plotting to reclaim the surface, and he has tried more than once to kidnap the Great Zapfish to power his weapons. Around the time of Splatoon 2, the arrival of a certain outsider sparked his interest in music, and he started mixing his own tracks and performing live sets. After that, he changed his title from \"Shogun\" to \"DJ\".",
+                "He comes across as a strict, fierce old military man, but he actually cares a lot about his people.",
+                "Unlike other Octarians, he doesn't seem to be able to take on a humanoid form. It is said to be due to an injury from the war.",
             ]
         },
         "Marina" : { 
             name: "Marina",
             summary: [
-                "A former [[Elite Octoling Soldier]] of the [[Octarian Army]], and one of the many Octarians who left the Army after DJ Octavio was defeated by Agent 3. Upon arriving at the surface, she met Pearl, and the two became friends and ultimately formed the idol duo [[Off the Hook]]. She has been actively helping Octarians who moved to the surface settle into stable lives, and she loves taking part in volunteer events for [[OCTA]]. In the Octo Expansion story, she helped Agent 8 fight against the threat. In the Side Order story, she appears as a special advisor to the [[Vector 8 Research Institute]] and the key stakeholder of the [[Memverse Project]]. The project was originally her concept, which she brought to V8 as a joint research initiative, and she works closely with several of its departments on the platform’s research and development."
+                "A former [[Elite Octoling Soldier]] of the [[Octarian Army]], and one of the many Octarians who left the Army after Octavio was defeated by Agent 3. Upon arriving at the surface, she met Pearl, and the two became friends and ultimately formed the idol duo [[Off the Hook]]. She has been actively helping Octarians who moved to the surface settle into stable lives, and she loves taking part in volunteer events for [[OCTA]]. In the Octo Expansion story, she helped Agent 8 fight against the threat. In the Side Order story, she appears as a special advisor to the [[Vector 8 Research Institute]] and the key stakeholder of the [[Memverse Project]]. The project was originally her concept, which she brought to V8 as a joint research initiative, and she works closely with several of its departments on the platform’s research and development."
             ]
         },
         "Pearl" : { 
