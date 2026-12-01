@@ -880,9 +880,9 @@ const SPLAT_LORE_DATA_ZHTW = {
         type: "Organization",
         summary : [ 
             "在高領地區山谷的地下活動的章魚社會，由芥末章魚將軍領導。",
-            "自從章魚在ME1900年代初期的大塗地戰敗給魷魚後，撤退到山谷地下的章魚為了像魷魚們搶回陸上領土，而逐漸變成軍事政府領導的社會。從中心的章魚學院到邊界的章魚平民農村都是隸屬於章魚軍團的範圍。", // talk about strict society and 
+            "自從章魚在ME1900年代初期的大塗地戰敗給魷魚後，撤退到山谷地下的章魚為了從魷魚們搶回陸上領土，而逐漸變成軍事政府領導的社會。從中心的章魚學院到邊界的章魚平民農村都是隸屬於章魚軍團的範圍。", // talk about strict society and 
             "長期有著缺乏能源的問題。曾經數次計畫搶奪高領市的電池鯰魚，但數次被新噴嘴小隊瓦解。在３號的活躍下軍團出現了前所未有的出走潮，導致內部一片混亂，但就算是在那之前似乎常常也會有章魚莫名其妙失蹤的狀況。",
-            "後期的軍團在經過內部改革之後放寬了許多限制。（待補）"] 
+            "後期的軍團在經過內部改革之後放寬了許多限制，後來甚至開放邊界，讓章魚們可以自由的進出山谷。"] 
     },
     "Vector 8 Research Institute" : {
         title: "V8科研中心",
@@ -899,19 +899,22 @@ const SPLAT_LORE_DATA_ZHTW = {
         title: "練魚公司",
         subtitle: "Kamabo Co.",
         type: "Organization",
-        summary: []
+        summary: [
+            "在深海地區和高領地區之間的交界處運營的大公司，主要的業務是維持水下生活空間的設施和深海地鐵的運營，似乎也有在進行生物研究。",
+            "在８號摧毀該公司的重要設施NILS像之後很快就迎來了破產，剩下的資產被章魚軍團和一群章魚研究員聯合買下。"
+        ]
     },
     "Squid Sisters": {
         title: "潮色姊妹",
         subtitle: "Squid Sisters",
         type: "Idol Group",
-        summary: []
+        summary: [""]
     },
     "Off the Hook": {
         title: "觸手酷妹",
         subtitle: "Off the Hook",
         type: "Idol Group",
-        summary: []
+        summary: [""]
     },
     "Wade's Smallfry" : {
         title: "偉德的小鮭魚",
@@ -927,7 +930,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Inkopolis",
         type: "Location",
         summary : [
-            "在高領地區中心的大都會，最著名的景點是高領市中心和高領廣場。",
+            "在高領地區中心的大都會，最著名的區域是高領市中心和高領廣場。",
             "又稱尚興市。"
         ]
     },
@@ -936,7 +939,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Inkadia",
         type: "Location",
         summary : [
-            "跟蠻殼地區和鹽辛地區比起來相對比較現代化的地區。高領市以外，軟體山和章魚軍團管轄的山谷都在高領地區的範疇以內，在水下也有深海村鎮。"
+            "跟蠻殼地區和鹽辛地區比起來相對比較現代化的地區。高領市以外，軟體山和章魚軍團管轄的山谷也都在高領地區的範疇以內。"
         ]
     },
     "Inkopolis Plaza" : {
@@ -952,7 +955,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Inkopolis Square",
         type: "Location",
         summary: [
-            "高領市的一處街區。原先這裡是治安有些問題的區域，但在高領市政府在實施改建計畫、並在ME2017年完成十代塔的翻修、以其作為第二個辦理漆彈賽的地方以後，變成了另一個年輕魷魚聚集的場所。"
+            "高領市的一處街區。原先這裡是治安有些問題的區域，但在高領市政府在實施改建計畫、並在ME2017年完成十足塔的翻修、以其作為第二個辦理漆彈賽的地方以後，變成了另一個年輕魷魚聚集的場所。"
         ]
     },
     "Inkopolis Tower": {
@@ -960,8 +963,9 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Inkopolis Tower",
         type: "Location",
         summary: [
-            "位於高領市中心的專門用來主辦漆彈賽的高塔。塔內社置了專用地下交通水管線，讓魷魚可以輕易的從魷空塔到移動到各式場景打漆彈。（待補）"
-//            ,"在ME2000年初，高領政府看上了水母社會的財力潛能和喜歡觀賞比賽的天性，開始了一系列將漆彈作為商業企劃主題的專案，，設置了專用地下交通水管線到這些場地讓魷魚可以輕易的從魷空塔到移動到各式場景打漆彈。"
+            "專門用來主辦漆彈賽的高塔，位於高領市中心，於ME2015年開張。",
+            "在ME2000年初，高領政府看上了水母社會的財力潛能和喜歡觀賞比賽的天性，開始了一系列將漆彈作為商業企劃主題的專案，魷空塔做為漆彈比賽選手的集散地，可以說是該專案的中心。",
+            "塔內設備基本上是為了比賽的魷魚而設計，有簡單的餐廳、大型遊戲機台區讓等候的選手可以打發時間、暖身用靶場、也可以預約會議室開作戰會議。塔內設置了專用地下交通水管線，讓魷魚可以輕易的從魷空塔到移動到各式場景打漆彈。"
         ]
     },
     "Bar‘N’Arcades": {
@@ -974,25 +978,25 @@ const SPLAT_LORE_DATA_ZHTW = {
         title: "蠻殼鎮",
         subtitle: "Splatsville",
         type: "Location",
-        summary: []
+        summary: [""]
     },
     "Octo Valley": {
         title: "蛸壺山谷",
         subtitle: "Octo Valley",
         type: "Location",
-        summary: ["章魚軍團的大本營，章魚兵學院和軍團政府都在這邊活動。（待補）"]
+        summary: ["章魚軍團的大本營。章魚兵學院和軍團政府都在這邊活動。在３號的影響下一度變得非常混亂。"]
     },
     "Octo Canyon": {
         title: "蛸壺峽谷",
         subtitle: "Octo Canyon",
         type: "Location",
-        summary: ["章魚軍團的另一塊區域。在這個地方的章魚兵們受到３號的影響較少，所以在章魚出走潮開始後，這裡變成守舊派的主要活動地點。（待補）"]
+        summary: ["章魚軍團的另一塊區域。在這個地方的章魚兵們受到３號的影響較少，所以在章魚出走潮開始後，這裡變成守舊派的主要活動地點。"]
     },
     "Mount Nantai": {
         title: "軟體山",
         subtitle: "Mount Nantai",
         type: "Location",
-        summary: []
+        summary: ["位於蛸壺山谷和高領市之間的一座山，是脫離軍團章魚們的必經之路，也是OCTA大本營的所在地。"]
     },
     "Deepsea Metro" : { //dont apply this into bio yet because we may want one for th event in octo expansion??
         title: "深海地鐵",
@@ -1014,14 +1018,14 @@ const SPLAT_LORE_DATA_ZHTW = {
         subtitle: "Humanoid Cephalopod",
         type: "Notes",
         summary: [
-            "魷魚和章魚的通稱。這兩個種族在演化出了獨特的身體構造－他們的身體構造大部分是以墨水組成。他們的身體在沾上太多不同顏色的墨水或是過量的水時，就會因為身體無法保持形狀而溶解身亡。（待補）"
+            "魷魚和章魚的通稱。這兩個種族在演化出了獨特的身體構造－他們的身體構造大部分是以墨水組成。他們的身體在沾上太多不同顏色的墨水或是過量的水時，就會因為身體無法保持形狀而溶解身亡，除非接上重生裝置。"
         ]
     },
     "Octarians" : {
         title: "地下章魚",
         subtitle: "Octarians",
         type: "Notes",
-        summary : [] // includes both octoling simple tentacle creature.
+        summary : ["住在章魚山谷地區的章魚總稱。除了人形章魚以外，也包括各種用章魚觸手製造的觸手兵。"] // includes both octoling simple tentacle creature.
     },    
     "Elite Octoling Soldier" : {
         title: "菁英章魚兵",
@@ -1035,7 +1039,7 @@ const SPLAT_LORE_DATA_ZHTW = {
         type: "Notes",
         summary : [
             "由練魚公司主導，透過深海地鐵運輸系統實行的一個身心體能測驗程序。是二代的章魚DLC中的劇情核心。",
-            "在進行測驗之前，他們會將受驗者過去的所有記憶移除，接著讓測驗者搭乘深海地鐵去各個測驗站進行體能挑戰，並在測驗過程中慢慢歸還受驗者的記憶。練魚公司聲稱會幫通過測驗的人實現一個願望，但直到８號的出現為止似乎都完全沒有人通過該程序，而且那些參加者最後都下落不明。", // need to fix on the part where no one pass - technically incorrect
+            "在進行測驗之前，他們會將受驗者過去的所有記憶移除，接著讓測驗者搭乘深海地鐵去各個測驗站進行體能挑戰，並在測驗過程中慢慢歸還受驗者的記憶。練魚公司聲稱會幫通過測驗的人實現一個願望，但絕大多數的參加者最後都下落不明。",
             "此測驗程序的真實用途似乎與篩選優秀個體有關。另外，這個測驗程序的合法性令人質疑。據調查，該程序在給第１０００８受驗者執行測驗之後迎來了終止。"
         ]
     },
@@ -1051,6 +1055,14 @@ const SPLAT_LORE_DATA_ZHTW = {
         title: "憶界宇宙計畫",
         subtitle: "Memverse Project",
         type: "Notes",
-        summary : []
-    }
+        summary : ["由飯田跟V8共同合作的企劃、用來幫助過去被深海地鐵測驗程序影醒的章魚。虛擬實境遊戲的開發似乎是該計畫的重要部份。"]
+    },
+    "Deepsea County" : {
+        title: "深海地區",
+        subtitle: "Deepsea County",
+        type: "Location",
+        summary : [
+            "水下地區的總稱。部份的居民住在人類過去在海裡留下的大型空間，其他的則住在自然泡泡空間裡，又或是直接在水裡居住。由於跟陸上鮮少有來往，這裡的當地文化跟陸上文化有著巨大的差別。"
+        ]
+    },
 };
