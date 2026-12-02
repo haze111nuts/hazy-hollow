@@ -175,7 +175,7 @@ const SPLAT_GROUP = {
             color: "#6c584c",
             cardStyle: "tag",
             members: [
-                "Angelica", "Lucian", "RJ", "Damian"
+                "Angelica", "RJ", "Lucian", "Damian"
             ]            
         },
         "Splatter Club" : { 
@@ -255,5 +255,7 @@ const SPLAT_LORE_COMMON_DATA = {
     "Elite Octoling Soldier"          : { color: "#7e2b4b" },
     "Deepsea Metro Testing Procedure" : { color: "#18b989" },
     "Project Lapis Lazuli"            : { color: "#180f91" },
-    "Memverse Project"                : { color: "#7b4fc9" }
+    "Memverse Project"                : { color: "#7b4fc9" },
+    "Hadalism"                        : { color: "#262633" }
+    
 };
