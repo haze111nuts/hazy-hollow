@@ -344,17 +344,43 @@ html.is-scroll-locked body {
   padding: 0.55rem 0.2rem 0.7rem;
   /* a soft halo so the name stays readable over the ink splash */
   /* text-shadow: 0 0 3px var(--card-bg), 0 0 6px var(--card-bg); */
-  /* outline color: the frame color at 60% — lower = more see-through */
-  --name-outline: color-mix(in srgb, var(--card-bg) 60%, transparent);
 
+  /* outline color: the frame color at 60% — lower = more see-through */
+  /* --name-outline: color-mix(in srgb, var(--card-bg) 60%, transparent);
   text-shadow:
     1.5px 0 0 var(--name-outline), -1.5px 0 0 var(--name-outline),
     0 1.5px 0 var(--name-outline), 0 -1.5px 0 var(--name-outline),
     1px 1px 0 var(--name-outline), -1px 1px 0 var(--name-outline),
-    1px -1px 0 var(--name-outline), -1px -1px 0 var(--name-outline);
+    1px -1px 0 var(--name-outline), -1px -1px 0 var(--name-outline); */
 
 }
 .splat-card > .splat-card-name { z-index: 3; }   /* above the splash */
+
+/* ---------- Chinese names ----------
+   Permanent Marker has no Chinese, so Chinese mode uses 清松手寫體8
+   (隨性), made a little thicker with a thin outline in the same color.
+   The font file only holds the characters used in the names — when you
+   add or rename a character, rebuild it with tools/subset-name-font.py
+   (missing characters just show in the regular font until then).
+   Thickness: the 0.4px (0 = the font as is). */
+@font-face {
+  font-family: "Jason Handwriting 8 Names";
+  src: url("fonts/jason-handwriting-8-names.woff") format("woff");
+  font-display: swap;
+}
+:lang(zh) .splat-card:not(.splat-card--reserved) .splat-card-name {
+  font-family: "Jason Handwriting 8 Names", "Nunito", sans-serif;
+  font-size: 1.3rem;
+  -webkit-text-stroke: 0.4px currentColor;
+}
+/* Alternative: Huninn 粉圓 (round, from Google Fonts — already in the
+   font link in oc-splatoon.html). To switch, comment out the rule just
+   above and remove the comment marks around this one:
+:lang(zh) .splat-card:not(.splat-card--reserved) .splat-card-name {
+  font-family: "Huninn", "Nunito", sans-serif;
+  font-size: 1.1rem;
+}
+*/
 
 /* the stroke of the character's color under the name */
 .splat-card:not(.splat-card--reserved) .splat-card-name::after {
