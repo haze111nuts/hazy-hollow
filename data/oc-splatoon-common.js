@@ -55,7 +55,7 @@ const SPLAT_CHARA_COMMON_DATA = {
     "Callie"             : { color: "#e944cd", type: "npc" },
     "Marie"              : { color: "#9ddd4a", type: "npc" },
     "Cuttlefish"         : { color: "#b8a378", type: "npc" },
-    "Octavio"            : { color: "#9c1b62", type: "npc" },
+    "Octavio"            : { color: "#c23b9a", type: "npc" },
     "Marina"             : { color: "#29ca87", type: "npc" },
     "Pearl"              : { color: "#e0599a", type: "npc" }
 };
